@@ -3,7 +3,7 @@
     "title": "BabyLog",
     "desc": "BabyLog",
     "type": "apps",
-    "url": "https://www.newon.app/ko/#babylog-app",
+    "url": "https://newon.app/ko/#babylog-app",
     "lang": "ko",
     "featured": true,
     "tags": [
@@ -15,7 +15,7 @@
     "title": "SAVY",
     "desc": "SAVY",
     "type": "apps",
-    "url": "https://www.newon.app/ko/#savy-app",
+    "url": "https://newon.app/ko/#savy-app",
     "lang": "ko",
     "featured": true,
     "tags": [
@@ -27,7 +27,7 @@
     "title": "My World",
     "desc": "My World",
     "type": "apps",
-    "url": "https://www.newon.app/ko/#myworld-app",
+    "url": "https://newon.app/ko/#myworld-app",
     "lang": "ko",
     "featured": true,
     "tags": [
@@ -39,7 +39,7 @@
     "title": "Pillmate",
     "desc": "Pillmate",
     "type": "apps",
-    "url": "https://www.newon.app/ko/#pillmate-app",
+    "url": "https://newon.app/ko/#pillmate-app",
     "lang": "ko",
     "featured": true,
     "tags": [
@@ -51,7 +51,7 @@
     "title": "OX MONTH",
     "desc": "OX MONTH",
     "type": "apps",
-    "url": "https://www.newon.app/ko/#ox-month",
+    "url": "https://newon.app/ko/#ox-month",
     "lang": "ko",
     "featured": true,
     "tags": [
@@ -63,7 +63,7 @@
     "title": "Newon+",
     "desc": "Newon+",
     "type": "apps",
-    "url": "https://www.newon.app/ko/#newon-plus-app",
+    "url": "https://newon.app/ko/#newon-plus-app",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -75,7 +75,7 @@
     "title": "PetLog",
     "desc": "PetLog",
     "type": "apps",
-    "url": "https://www.newon.app/ko/#petlog-app",
+    "url": "https://newon.app/ko/#petlog-app",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -87,7 +87,7 @@
     "title": "GoalUp",
     "desc": "GoalUp",
     "type": "apps",
-    "url": "https://www.newon.app/ko/#goalup-app",
+    "url": "https://newon.app/ko/#goalup-app",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -99,7 +99,7 @@
     "title": "CountUp",
     "desc": "CountUp",
     "type": "apps",
-    "url": "https://www.newon.app/ko/#countup-app",
+    "url": "https://newon.app/ko/#countup-app",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -111,7 +111,7 @@
     "title": "SubPing",
     "desc": "SubPing",
     "type": "apps",
-    "url": "https://www.newon.app/ko/#subping-app",
+    "url": "https://newon.app/ko/#subping-app",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -123,7 +123,7 @@
     "title": "PiggyUp",
     "desc": "PiggyUp",
     "type": "apps",
-    "url": "https://www.newon.app/ko/#piggyup-app",
+    "url": "https://newon.app/ko/#piggyup-app",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -135,7 +135,7 @@
     "title": "EatOn",
     "desc": "EatOn",
     "type": "apps",
-    "url": "https://www.newon.app/ko/#eaton-app",
+    "url": "https://newon.app/ko/#eaton-app",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -147,7 +147,7 @@
     "title": "FitOn",
     "desc": "FitOn",
     "type": "apps",
-    "url": "https://www.newon.app/ko/#fiton-app",
+    "url": "https://newon.app/ko/#fiton-app",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -159,7 +159,7 @@
     "title": "404: HUMAN",
     "desc": "",
     "type": "games",
-    "url": "https://www.newon.app/ko/404-human/",
+    "url": "https://newon.app/ko/404-human/",
     "lang": "ko",
     "featured": true,
     "tags": [
@@ -170,7 +170,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/ko/ai/products/",
+    "url": "https://newon.app/ko/ai/products/",
     "lang": "ko",
     "featured": true,
     "tags": [
@@ -181,7 +181,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/ko/ai/products/",
+    "url": "https://newon.app/ko/ai/products/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -192,7 +192,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/ko/ai/products/",
+    "url": "https://newon.app/ko/ai/products/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -203,7 +203,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/ko/ai/products/",
+    "url": "https://newon.app/ko/ai/products/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -214,7 +214,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/ko/saas/products/",
+    "url": "https://newon.app/ko/saas/products/",
     "lang": "ko",
     "featured": true,
     "tags": [
@@ -225,7 +225,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/ko/saas/products/",
+    "url": "https://newon.app/ko/saas/products/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -236,7 +236,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/ko/saas/products/",
+    "url": "https://newon.app/ko/saas/products/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -247,7 +247,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/ko/saas/products/",
+    "url": "https://newon.app/ko/saas/products/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -259,7 +259,7 @@
     "title": "QR Code Generator",
     "desc": "텍스트와 URL을 QR 코드로 변환",
     "type": "tools",
-    "url": "https://www.newon.app/ko/tools/qr/",
+    "url": "https://newon.app/ko/tools/qr/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -273,7 +273,7 @@
     "title": "Random Picker",
     "desc": "목록에서 항목을 무작위로 선택",
     "type": "tools",
-    "url": "https://www.newon.app/ko/tools/random-picker/",
+    "url": "https://newon.app/ko/tools/random-picker/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -287,7 +287,7 @@
     "title": "Wheel Spinner",
     "desc": "룰렛으로 항목을 랜덤 선택",
     "type": "tools",
-    "url": "https://www.newon.app/ko/tools/wheel/",
+    "url": "https://newon.app/ko/tools/wheel/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -301,7 +301,7 @@
     "title": "디데이 계산기",
     "desc": "목표일까지 남은 날짜를 D− / D+로 계산합니다.",
     "type": "tools",
-    "url": "https://www.newon.app/ko/tools/dday/",
+    "url": "https://newon.app/ko/tools/dday/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -315,7 +315,7 @@
     "title": "글자 수 세기",
     "desc": "텍스트의 글자 수, 공백 제외, 단어 수, 줄 수를 바로 확인합니다.",
     "type": "tools",
-    "url": "https://www.newon.app/ko/tools/counter/",
+    "url": "https://newon.app/ko/tools/counter/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -329,7 +329,7 @@
     "title": "Password Generator",
     "desc": "조건에 맞는 안전한 비밀번호 생성",
     "type": "tools",
-    "url": "https://www.newon.app/ko/tools/password/",
+    "url": "https://newon.app/ko/tools/password/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -343,7 +343,7 @@
     "title": "UUID Generator",
     "desc": "UUID v4 즉시 생성",
     "type": "tools",
-    "url": "https://www.newon.app/ko/tools/uuid/",
+    "url": "https://newon.app/ko/tools/uuid/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -357,7 +357,7 @@
     "title": "JSON 포맷터",
     "desc": "JSON을 정리(포맷)·압축(minify)·검증합니다.",
     "type": "tools",
-    "url": "https://www.newon.app/ko/tools/json/",
+    "url": "https://newon.app/ko/tools/json/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -371,7 +371,7 @@
     "title": "Color Converter",
     "desc": "HEX와 RGB 색상 변환",
     "type": "tools",
-    "url": "https://www.newon.app/ko/tools/color/",
+    "url": "https://newon.app/ko/tools/color/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -385,7 +385,7 @@
     "title": "Percentage Calculator",
     "desc": "퍼센트와 증감률 계산",
     "type": "tools",
-    "url": "https://www.newon.app/ko/tools/percent/",
+    "url": "https://newon.app/ko/tools/percent/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -399,7 +399,7 @@
     "title": "Subscription Cost Calculator",
     "desc": "구독 서비스 비용 합산",
     "type": "tools",
-    "url": "https://www.newon.app/ko/tools/subscription/",
+    "url": "https://newon.app/ko/tools/subscription/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -413,7 +413,7 @@
     "title": "Date Calculator",
     "desc": "두 날짜 사이 기간 계산",
     "type": "tools",
-    "url": "https://www.newon.app/ko/tools/date/",
+    "url": "https://newon.app/ko/tools/date/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -427,7 +427,7 @@
     "title": "UTM Builder",
     "desc": "캠페인 URL에 UTM 파라미터를 붙여 추적 URL을 만듭니다.",
     "type": "tools",
-    "url": "https://www.newon.app/ko/tools/utm/",
+    "url": "https://newon.app/ko/tools/utm/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -441,7 +441,7 @@
     "title": "App Launch Checklist",
     "desc": "앱 출시 전 체크리스트 (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/ko/tools/app-launch-checklist/",
+    "url": "https://newon.app/ko/tools/app-launch-checklist/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -455,7 +455,7 @@
     "title": "MVP Planner",
     "desc": "MVP 범위와 우선순위 정리 (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/ko/tools/mvp-planner/",
+    "url": "https://newon.app/ko/tools/mvp-planner/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -469,7 +469,7 @@
     "title": "App Pricing Calculator",
     "desc": "앱·구독 가격 시나리오 계산 (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/ko/tools/app-pricing-calculator/",
+    "url": "https://newon.app/ko/tools/app-pricing-calculator/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -482,7 +482,7 @@
   {
     "title": "products",
     "type": "page",
-    "url": "https://www.newon.app/ko/products/",
+    "url": "https://newon.app/ko/products/",
     "lang": "ko",
     "featured": true,
     "tags": [
@@ -492,7 +492,7 @@
   {
     "title": "ai",
     "type": "page",
-    "url": "https://www.newon.app/ko/ai/",
+    "url": "https://newon.app/ko/ai/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -502,7 +502,7 @@
   {
     "title": "saas",
     "type": "page",
-    "url": "https://www.newon.app/ko/saas/",
+    "url": "https://newon.app/ko/saas/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -512,7 +512,7 @@
   {
     "title": "games",
     "type": "page",
-    "url": "https://www.newon.app/ko/games/",
+    "url": "https://newon.app/ko/games/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -522,7 +522,7 @@
   {
     "title": "business",
     "type": "page",
-    "url": "https://www.newon.app/ko/business/",
+    "url": "https://newon.app/ko/business/",
     "lang": "ko",
     "featured": true,
     "tags": [
@@ -532,7 +532,7 @@
   {
     "title": "tools",
     "type": "page",
-    "url": "https://www.newon.app/ko/tools/",
+    "url": "https://newon.app/ko/tools/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -542,7 +542,7 @@
   {
     "title": "리소스",
     "type": "page",
-    "url": "https://www.newon.app/ko/resources/",
+    "url": "https://newon.app/ko/resources/",
     "lang": "ko",
     "featured": true,
     "tags": [
@@ -552,7 +552,7 @@
   {
     "title": "store",
     "type": "page",
-    "url": "https://www.newon.app/ko/resources/store/",
+    "url": "https://newon.app/ko/resources/store/",
     "lang": "ko",
     "featured": true,
     "tags": [
@@ -563,7 +563,7 @@
   {
     "title": "insights",
     "type": "page",
-    "url": "https://www.newon.app/ko/resources/insights/",
+    "url": "https://newon.app/ko/resources/insights/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -574,7 +574,7 @@
   {
     "title": "blog",
     "type": "page",
-    "url": "https://www.newon.app/ko/resources/blog/",
+    "url": "https://newon.app/ko/resources/blog/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -585,7 +585,7 @@
   {
     "title": "newsletter",
     "type": "page",
-    "url": "https://www.newon.app/ko/resources/newsletter/",
+    "url": "https://newon.app/ko/resources/newsletter/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -596,7 +596,7 @@
   {
     "title": "education",
     "type": "page",
-    "url": "https://www.newon.app/ko/resources/education/",
+    "url": "https://newon.app/ko/resources/education/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -608,7 +608,7 @@
     "title": "NEWON Project Starter Kit",
     "desc": "프로젝트 시작에 필요한 요구사항·견적·범위·계약 초안·납품 체크리스트 5종 실무 문서 키트.",
     "type": "store",
-    "url": "https://www.newon.app/ko/resources/store/newon-project-starter-kit/",
+    "url": "https://newon.app/ko/resources/store/newon-project-starter-kit/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -621,7 +621,7 @@
     "title": "App Launch Kit",
     "desc": "앱 출시 전 체크리스트, 스토어 메타, 런칭 일정 템플릿.",
     "type": "store",
-    "url": "https://www.newon.app/ko/resources/store/app-launch-kit/",
+    "url": "https://newon.app/ko/resources/store/app-launch-kit/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -634,7 +634,7 @@
     "title": "MVP Planning Kit",
     "desc": "문제 정의부터 범위 결정까지 MVP 기획 워크시트.",
     "type": "store",
-    "url": "https://www.newon.app/ko/resources/store/mvp-planning-kit/",
+    "url": "https://newon.app/ko/resources/store/mvp-planning-kit/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -647,7 +647,7 @@
     "title": "Website Launch Checklist",
     "desc": "웹사이트 런칭 전 SEO·성능·콘텐츠·법적 고지 체크리스트.",
     "type": "store",
-    "url": "https://www.newon.app/ko/resources/store/website-launch-checklist/",
+    "url": "https://newon.app/ko/resources/store/website-launch-checklist/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -660,7 +660,7 @@
     "title": "Business Planning Workbook",
     "desc": "문제·시장·모델·실행 계획을 한 권으로 정리하는 워크북.",
     "type": "store",
-    "url": "https://www.newon.app/ko/resources/store/business-planning-workbook/",
+    "url": "https://newon.app/ko/resources/store/business-planning-workbook/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -673,7 +673,7 @@
     "title": "Product Research Template",
     "desc": "인터뷰·가설·경쟁 관찰을 정리하는 제품 리서치 템플릿.",
     "type": "store",
-    "url": "https://www.newon.app/ko/resources/store/product-research-template/",
+    "url": "https://newon.app/ko/resources/store/product-research-template/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -686,7 +686,7 @@
     "title": "Founder Dashboard",
     "desc": "지표·할 일·실험을 한곳에 모은 창업자용 대시보드 템플릿.",
     "type": "store",
-    "url": "https://www.newon.app/ko/resources/store/founder-dashboard/",
+    "url": "https://newon.app/ko/resources/store/founder-dashboard/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -699,7 +699,7 @@
     "title": "Product Roadmap Template",
     "desc": "분기·테마 중심으로 로드맵을 정리하는 템플릿.",
     "type": "store",
-    "url": "https://www.newon.app/ko/resources/store/product-roadmap/",
+    "url": "https://newon.app/ko/resources/store/product-roadmap/",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -712,7 +712,7 @@
     "title": "FROM IDEA TO MVP",
     "desc": "아이디어를 검증 가능한 최소 제품으로 좁히는 방법.",
     "type": "education",
-    "url": "https://www.newon.app/ko/resources/education/#idea-to-mvp",
+    "url": "https://newon.app/ko/resources/education/#idea-to-mvp",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -723,7 +723,7 @@
     "title": "PRODUCT THINKING",
     "desc": "기능이 아니라 문제와 사용자 흐름으로 제품을 보는 관점.",
     "type": "education",
-    "url": "https://www.newon.app/ko/resources/education/#product-thinking",
+    "url": "https://newon.app/ko/resources/education/#product-thinking",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -734,7 +734,7 @@
     "title": "BUILDING WITH AI",
     "desc": "AI를 보조로 쓰며 실제 제품을 만드는 실무 패턴.",
     "type": "education",
-    "url": "https://www.newon.app/ko/resources/education/#building-with-ai",
+    "url": "https://newon.app/ko/resources/education/#building-with-ai",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -745,7 +745,7 @@
     "title": "APP LAUNCH BASICS",
     "desc": "스토어 출시, 메타, 초기 피드백까지 런칭의 기본기.",
     "type": "education",
-    "url": "https://www.newon.app/ko/resources/education/#app-launch-basics",
+    "url": "https://newon.app/ko/resources/education/#app-launch-basics",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -756,7 +756,7 @@
     "title": "VALIDATING IDEAS",
     "desc": "크게 만들기 전에 가설을 빠르게 확인하는 방법.",
     "type": "education",
-    "url": "https://www.newon.app/ko/resources/education/#validating-ideas",
+    "url": "https://newon.app/ko/resources/education/#validating-ideas",
     "lang": "ko",
     "featured": false,
     "tags": [
@@ -767,7 +767,7 @@
     "title": "BabyLog",
     "desc": "BabyLog",
     "type": "apps",
-    "url": "https://www.newon.app/en/#babylog-app",
+    "url": "https://newon.app/en/#babylog-app",
     "lang": "en",
     "featured": true,
     "tags": [
@@ -779,7 +779,7 @@
     "title": "SAVY",
     "desc": "SAVY",
     "type": "apps",
-    "url": "https://www.newon.app/en/#savy-app",
+    "url": "https://newon.app/en/#savy-app",
     "lang": "en",
     "featured": true,
     "tags": [
@@ -791,7 +791,7 @@
     "title": "My World",
     "desc": "My World",
     "type": "apps",
-    "url": "https://www.newon.app/en/#myworld-app",
+    "url": "https://newon.app/en/#myworld-app",
     "lang": "en",
     "featured": true,
     "tags": [
@@ -803,7 +803,7 @@
     "title": "Pillmate",
     "desc": "Pillmate",
     "type": "apps",
-    "url": "https://www.newon.app/en/#pillmate-app",
+    "url": "https://newon.app/en/#pillmate-app",
     "lang": "en",
     "featured": true,
     "tags": [
@@ -815,7 +815,7 @@
     "title": "OX MONTH",
     "desc": "OX MONTH",
     "type": "apps",
-    "url": "https://www.newon.app/en/#ox-month",
+    "url": "https://newon.app/en/#ox-month",
     "lang": "en",
     "featured": true,
     "tags": [
@@ -827,7 +827,7 @@
     "title": "Newon+",
     "desc": "Newon+",
     "type": "apps",
-    "url": "https://www.newon.app/en/#newon-plus-app",
+    "url": "https://newon.app/en/#newon-plus-app",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -839,7 +839,7 @@
     "title": "PetLog",
     "desc": "PetLog",
     "type": "apps",
-    "url": "https://www.newon.app/en/#petlog-app",
+    "url": "https://newon.app/en/#petlog-app",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -851,7 +851,7 @@
     "title": "GoalUp",
     "desc": "GoalUp",
     "type": "apps",
-    "url": "https://www.newon.app/en/#goalup-app",
+    "url": "https://newon.app/en/#goalup-app",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -863,7 +863,7 @@
     "title": "CountUp",
     "desc": "CountUp",
     "type": "apps",
-    "url": "https://www.newon.app/en/#countup-app",
+    "url": "https://newon.app/en/#countup-app",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -875,7 +875,7 @@
     "title": "SubPing",
     "desc": "SubPing",
     "type": "apps",
-    "url": "https://www.newon.app/en/#subping-app",
+    "url": "https://newon.app/en/#subping-app",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -887,7 +887,7 @@
     "title": "PiggyUp",
     "desc": "PiggyUp",
     "type": "apps",
-    "url": "https://www.newon.app/en/#piggyup-app",
+    "url": "https://newon.app/en/#piggyup-app",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -899,7 +899,7 @@
     "title": "EatOn",
     "desc": "EatOn",
     "type": "apps",
-    "url": "https://www.newon.app/en/#eaton-app",
+    "url": "https://newon.app/en/#eaton-app",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -911,7 +911,7 @@
     "title": "FitOn",
     "desc": "FitOn",
     "type": "apps",
-    "url": "https://www.newon.app/en/#fiton-app",
+    "url": "https://newon.app/en/#fiton-app",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -923,7 +923,7 @@
     "title": "404: HUMAN",
     "desc": "",
     "type": "games",
-    "url": "https://www.newon.app/en/404-human/",
+    "url": "https://newon.app/en/404-human/",
     "lang": "en",
     "featured": true,
     "tags": [
@@ -934,7 +934,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/en/ai/products/",
+    "url": "https://newon.app/en/ai/products/",
     "lang": "en",
     "featured": true,
     "tags": [
@@ -945,7 +945,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/en/ai/products/",
+    "url": "https://newon.app/en/ai/products/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -956,7 +956,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/en/ai/products/",
+    "url": "https://newon.app/en/ai/products/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -967,7 +967,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/en/ai/products/",
+    "url": "https://newon.app/en/ai/products/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -978,7 +978,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/en/saas/products/",
+    "url": "https://newon.app/en/saas/products/",
     "lang": "en",
     "featured": true,
     "tags": [
@@ -989,7 +989,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/en/saas/products/",
+    "url": "https://newon.app/en/saas/products/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1000,7 +1000,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/en/saas/products/",
+    "url": "https://newon.app/en/saas/products/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1011,7 +1011,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/en/saas/products/",
+    "url": "https://newon.app/en/saas/products/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1023,7 +1023,7 @@
     "title": "QR Code Generator",
     "desc": "Turn text and URLs into QR codes",
     "type": "tools",
-    "url": "https://www.newon.app/en/tools/qr/",
+    "url": "https://newon.app/en/tools/qr/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1037,7 +1037,7 @@
     "title": "Random Picker",
     "desc": "Pick one item from a list at random",
     "type": "tools",
-    "url": "https://www.newon.app/en/tools/random-picker/",
+    "url": "https://newon.app/en/tools/random-picker/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1051,7 +1051,7 @@
     "title": "Wheel Spinner",
     "desc": "Spin a wheel to pick an item",
     "type": "tools",
-    "url": "https://www.newon.app/en/tools/wheel/",
+    "url": "https://newon.app/en/tools/wheel/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1065,7 +1065,7 @@
     "title": "D-Day Calculator",
     "desc": "Count days to a target date as D− / D+.",
     "type": "tools",
-    "url": "https://www.newon.app/en/tools/dday/",
+    "url": "https://newon.app/en/tools/dday/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1079,7 +1079,7 @@
     "title": "Character Counter",
     "desc": "Count characters, characters without spaces, words, and lines.",
     "type": "tools",
-    "url": "https://www.newon.app/en/tools/counter/",
+    "url": "https://newon.app/en/tools/counter/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1093,7 +1093,7 @@
     "title": "Password Generator",
     "desc": "Generate secure passwords to your rules",
     "type": "tools",
-    "url": "https://www.newon.app/en/tools/password/",
+    "url": "https://newon.app/en/tools/password/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1107,7 +1107,7 @@
     "title": "UUID Generator",
     "desc": "Generate UUID v4 instantly",
     "type": "tools",
-    "url": "https://www.newon.app/en/tools/uuid/",
+    "url": "https://newon.app/en/tools/uuid/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1121,7 +1121,7 @@
     "title": "JSON Formatter",
     "desc": "Format, minify, and validate JSON",
     "type": "tools",
-    "url": "https://www.newon.app/en/tools/json/",
+    "url": "https://newon.app/en/tools/json/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1135,7 +1135,7 @@
     "title": "Color Converter",
     "desc": "Convert HEX and RGB colors",
     "type": "tools",
-    "url": "https://www.newon.app/en/tools/color/",
+    "url": "https://newon.app/en/tools/color/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1149,7 +1149,7 @@
     "title": "Percentage Calculator",
     "desc": "Calculate percentages and change",
     "type": "tools",
-    "url": "https://www.newon.app/en/tools/percent/",
+    "url": "https://newon.app/en/tools/percent/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1163,7 +1163,7 @@
     "title": "Subscription Cost Calculator",
     "desc": "Sum subscription service costs",
     "type": "tools",
-    "url": "https://www.newon.app/en/tools/subscription/",
+    "url": "https://newon.app/en/tools/subscription/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1177,7 +1177,7 @@
     "title": "Date Calculator",
     "desc": "Calculate the span between two dates",
     "type": "tools",
-    "url": "https://www.newon.app/en/tools/date/",
+    "url": "https://newon.app/en/tools/date/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1191,7 +1191,7 @@
     "title": "UTM Builder",
     "desc": "Build campaign URLs with UTM parameters.",
     "type": "tools",
-    "url": "https://www.newon.app/en/tools/utm/",
+    "url": "https://newon.app/en/tools/utm/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1205,7 +1205,7 @@
     "title": "App Launch Checklist",
     "desc": "Pre-launch app checklist (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/en/tools/app-launch-checklist/",
+    "url": "https://newon.app/en/tools/app-launch-checklist/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1219,7 +1219,7 @@
     "title": "MVP Planner",
     "desc": "Scope and prioritize an MVP (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/en/tools/mvp-planner/",
+    "url": "https://newon.app/en/tools/mvp-planner/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1233,7 +1233,7 @@
     "title": "App Pricing Calculator",
     "desc": "Model app and subscription pricing (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/en/tools/app-pricing-calculator/",
+    "url": "https://newon.app/en/tools/app-pricing-calculator/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1246,7 +1246,7 @@
   {
     "title": "products",
     "type": "page",
-    "url": "https://www.newon.app/en/products/",
+    "url": "https://newon.app/en/products/",
     "lang": "en",
     "featured": true,
     "tags": [
@@ -1256,7 +1256,7 @@
   {
     "title": "ai",
     "type": "page",
-    "url": "https://www.newon.app/en/ai/",
+    "url": "https://newon.app/en/ai/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1266,7 +1266,7 @@
   {
     "title": "saas",
     "type": "page",
-    "url": "https://www.newon.app/en/saas/",
+    "url": "https://newon.app/en/saas/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1276,7 +1276,7 @@
   {
     "title": "games",
     "type": "page",
-    "url": "https://www.newon.app/en/games/",
+    "url": "https://newon.app/en/games/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1286,7 +1286,7 @@
   {
     "title": "business",
     "type": "page",
-    "url": "https://www.newon.app/en/business/",
+    "url": "https://newon.app/en/business/",
     "lang": "en",
     "featured": true,
     "tags": [
@@ -1296,7 +1296,7 @@
   {
     "title": "tools",
     "type": "page",
-    "url": "https://www.newon.app/en/tools/",
+    "url": "https://newon.app/en/tools/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1306,7 +1306,7 @@
   {
     "title": "Resources",
     "type": "page",
-    "url": "https://www.newon.app/en/resources/",
+    "url": "https://newon.app/en/resources/",
     "lang": "en",
     "featured": true,
     "tags": [
@@ -1316,7 +1316,7 @@
   {
     "title": "store",
     "type": "page",
-    "url": "https://www.newon.app/en/resources/store/",
+    "url": "https://newon.app/en/resources/store/",
     "lang": "en",
     "featured": true,
     "tags": [
@@ -1327,7 +1327,7 @@
   {
     "title": "insights",
     "type": "page",
-    "url": "https://www.newon.app/en/resources/insights/",
+    "url": "https://newon.app/en/resources/insights/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1338,7 +1338,7 @@
   {
     "title": "blog",
     "type": "page",
-    "url": "https://www.newon.app/en/resources/blog/",
+    "url": "https://newon.app/en/resources/blog/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1349,7 +1349,7 @@
   {
     "title": "newsletter",
     "type": "page",
-    "url": "https://www.newon.app/en/resources/newsletter/",
+    "url": "https://newon.app/en/resources/newsletter/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1360,7 +1360,7 @@
   {
     "title": "education",
     "type": "page",
-    "url": "https://www.newon.app/en/resources/education/",
+    "url": "https://newon.app/en/resources/education/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1372,7 +1372,7 @@
     "title": "NEWON Project Starter Kit",
     "desc": "A five-document business kit: requirements, quotation, scope, contract draft, and delivery checklist.",
     "type": "store",
-    "url": "https://www.newon.app/en/resources/store/newon-project-starter-kit/",
+    "url": "https://newon.app/en/resources/store/newon-project-starter-kit/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1385,7 +1385,7 @@
     "title": "App Launch Kit",
     "desc": "Pre-launch checklist, store metadata, and launch schedule templates.",
     "type": "store",
-    "url": "https://www.newon.app/en/resources/store/app-launch-kit/",
+    "url": "https://newon.app/en/resources/store/app-launch-kit/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1398,7 +1398,7 @@
     "title": "MVP Planning Kit",
     "desc": "Worksheets from problem definition through MVP scope.",
     "type": "store",
-    "url": "https://www.newon.app/en/resources/store/mvp-planning-kit/",
+    "url": "https://newon.app/en/resources/store/mvp-planning-kit/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1411,7 +1411,7 @@
     "title": "Website Launch Checklist",
     "desc": "Pre-launch checklist for SEO, performance, content, and legal notices.",
     "type": "store",
-    "url": "https://www.newon.app/en/resources/store/website-launch-checklist/",
+    "url": "https://newon.app/en/resources/store/website-launch-checklist/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1424,7 +1424,7 @@
     "title": "Business Planning Workbook",
     "desc": "A workbook to structure problem, market, model, and execution plans.",
     "type": "store",
-    "url": "https://www.newon.app/en/resources/store/business-planning-workbook/",
+    "url": "https://newon.app/en/resources/store/business-planning-workbook/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1437,7 +1437,7 @@
     "title": "Product Research Template",
     "desc": "A product research template for interviews, hypotheses, and competitor notes.",
     "type": "store",
-    "url": "https://www.newon.app/en/resources/store/product-research-template/",
+    "url": "https://newon.app/en/resources/store/product-research-template/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1450,7 +1450,7 @@
     "title": "Founder Dashboard",
     "desc": "A founder dashboard template for metrics, tasks, and experiments.",
     "type": "store",
-    "url": "https://www.newon.app/en/resources/store/founder-dashboard/",
+    "url": "https://newon.app/en/resources/store/founder-dashboard/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1463,7 +1463,7 @@
     "title": "Product Roadmap Template",
     "desc": "A roadmap template organized by quarter and theme.",
     "type": "store",
-    "url": "https://www.newon.app/en/resources/store/product-roadmap/",
+    "url": "https://newon.app/en/resources/store/product-roadmap/",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1476,7 +1476,7 @@
     "title": "FROM IDEA TO MVP",
     "desc": "How to narrow an idea into a testable minimum product.",
     "type": "education",
-    "url": "https://www.newon.app/en/resources/education/#idea-to-mvp",
+    "url": "https://newon.app/en/resources/education/#idea-to-mvp",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1487,7 +1487,7 @@
     "title": "PRODUCT THINKING",
     "desc": "Seeing products through problems and user flows—not feature lists.",
     "type": "education",
-    "url": "https://www.newon.app/en/resources/education/#product-thinking",
+    "url": "https://newon.app/en/resources/education/#product-thinking",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1498,7 +1498,7 @@
     "title": "BUILDING WITH AI",
     "desc": "Practical patterns for shipping real products with AI as a partner.",
     "type": "education",
-    "url": "https://www.newon.app/en/resources/education/#building-with-ai",
+    "url": "https://newon.app/en/resources/education/#building-with-ai",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1509,7 +1509,7 @@
     "title": "APP LAUNCH BASICS",
     "desc": "Launch fundamentals: store listing, metadata, and early feedback.",
     "type": "education",
-    "url": "https://www.newon.app/en/resources/education/#app-launch-basics",
+    "url": "https://newon.app/en/resources/education/#app-launch-basics",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1520,7 +1520,7 @@
     "title": "VALIDATING IDEAS",
     "desc": "Ways to test a hypothesis quickly before building big.",
     "type": "education",
-    "url": "https://www.newon.app/en/resources/education/#validating-ideas",
+    "url": "https://newon.app/en/resources/education/#validating-ideas",
     "lang": "en",
     "featured": false,
     "tags": [
@@ -1531,7 +1531,7 @@
     "title": "BabyLog",
     "desc": "BabyLog",
     "type": "apps",
-    "url": "https://www.newon.app/ja/#babylog-app",
+    "url": "https://newon.app/ja/#babylog-app",
     "lang": "ja",
     "featured": true,
     "tags": [
@@ -1543,7 +1543,7 @@
     "title": "SAVY",
     "desc": "SAVY",
     "type": "apps",
-    "url": "https://www.newon.app/ja/#savy-app",
+    "url": "https://newon.app/ja/#savy-app",
     "lang": "ja",
     "featured": true,
     "tags": [
@@ -1555,7 +1555,7 @@
     "title": "My World",
     "desc": "My World",
     "type": "apps",
-    "url": "https://www.newon.app/ja/#myworld-app",
+    "url": "https://newon.app/ja/#myworld-app",
     "lang": "ja",
     "featured": true,
     "tags": [
@@ -1567,7 +1567,7 @@
     "title": "Pillmate",
     "desc": "Pillmate",
     "type": "apps",
-    "url": "https://www.newon.app/ja/#pillmate-app",
+    "url": "https://newon.app/ja/#pillmate-app",
     "lang": "ja",
     "featured": true,
     "tags": [
@@ -1579,7 +1579,7 @@
     "title": "OX MONTH",
     "desc": "OX MONTH",
     "type": "apps",
-    "url": "https://www.newon.app/ja/#ox-month",
+    "url": "https://newon.app/ja/#ox-month",
     "lang": "ja",
     "featured": true,
     "tags": [
@@ -1591,7 +1591,7 @@
     "title": "Newon+",
     "desc": "Newon+",
     "type": "apps",
-    "url": "https://www.newon.app/ja/#newon-plus-app",
+    "url": "https://newon.app/ja/#newon-plus-app",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1603,7 +1603,7 @@
     "title": "PetLog",
     "desc": "PetLog",
     "type": "apps",
-    "url": "https://www.newon.app/ja/#petlog-app",
+    "url": "https://newon.app/ja/#petlog-app",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1615,7 +1615,7 @@
     "title": "GoalUp",
     "desc": "GoalUp",
     "type": "apps",
-    "url": "https://www.newon.app/ja/#goalup-app",
+    "url": "https://newon.app/ja/#goalup-app",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1627,7 +1627,7 @@
     "title": "CountUp",
     "desc": "CountUp",
     "type": "apps",
-    "url": "https://www.newon.app/ja/#countup-app",
+    "url": "https://newon.app/ja/#countup-app",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1639,7 +1639,7 @@
     "title": "SubPing",
     "desc": "SubPing",
     "type": "apps",
-    "url": "https://www.newon.app/ja/#subping-app",
+    "url": "https://newon.app/ja/#subping-app",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1651,7 +1651,7 @@
     "title": "PiggyUp",
     "desc": "PiggyUp",
     "type": "apps",
-    "url": "https://www.newon.app/ja/#piggyup-app",
+    "url": "https://newon.app/ja/#piggyup-app",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1663,7 +1663,7 @@
     "title": "EatOn",
     "desc": "EatOn",
     "type": "apps",
-    "url": "https://www.newon.app/ja/#eaton-app",
+    "url": "https://newon.app/ja/#eaton-app",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1675,7 +1675,7 @@
     "title": "FitOn",
     "desc": "FitOn",
     "type": "apps",
-    "url": "https://www.newon.app/ja/#fiton-app",
+    "url": "https://newon.app/ja/#fiton-app",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1687,7 +1687,7 @@
     "title": "404: HUMAN",
     "desc": "",
     "type": "games",
-    "url": "https://www.newon.app/ja/404-human/",
+    "url": "https://newon.app/ja/404-human/",
     "lang": "ja",
     "featured": true,
     "tags": [
@@ -1698,7 +1698,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/ja/ai/products/",
+    "url": "https://newon.app/ja/ai/products/",
     "lang": "ja",
     "featured": true,
     "tags": [
@@ -1709,7 +1709,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/ja/ai/products/",
+    "url": "https://newon.app/ja/ai/products/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1720,7 +1720,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/ja/ai/products/",
+    "url": "https://newon.app/ja/ai/products/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1731,7 +1731,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/ja/ai/products/",
+    "url": "https://newon.app/ja/ai/products/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1742,7 +1742,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/ja/saas/products/",
+    "url": "https://newon.app/ja/saas/products/",
     "lang": "ja",
     "featured": true,
     "tags": [
@@ -1753,7 +1753,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/ja/saas/products/",
+    "url": "https://newon.app/ja/saas/products/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1764,7 +1764,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/ja/saas/products/",
+    "url": "https://newon.app/ja/saas/products/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1775,7 +1775,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/ja/saas/products/",
+    "url": "https://newon.app/ja/saas/products/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1787,7 +1787,7 @@
     "title": "QR Code Generator",
     "desc": "Turn text and URLs into QR codes",
     "type": "tools",
-    "url": "https://www.newon.app/ja/tools/qr/",
+    "url": "https://newon.app/ja/tools/qr/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1801,7 +1801,7 @@
     "title": "Random Picker",
     "desc": "Pick one item from a list at random",
     "type": "tools",
-    "url": "https://www.newon.app/ja/tools/random-picker/",
+    "url": "https://newon.app/ja/tools/random-picker/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1815,7 +1815,7 @@
     "title": "Wheel Spinner",
     "desc": "Spin a wheel to pick an item",
     "type": "tools",
-    "url": "https://www.newon.app/ja/tools/wheel/",
+    "url": "https://newon.app/ja/tools/wheel/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1829,7 +1829,7 @@
     "title": "D-Day Calculator",
     "desc": "Count days to a target date as D− / D+.",
     "type": "tools",
-    "url": "https://www.newon.app/ja/tools/dday/",
+    "url": "https://newon.app/ja/tools/dday/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1843,7 +1843,7 @@
     "title": "Character Counter",
     "desc": "Count characters, characters without spaces, words, and lines.",
     "type": "tools",
-    "url": "https://www.newon.app/ja/tools/counter/",
+    "url": "https://newon.app/ja/tools/counter/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1857,7 +1857,7 @@
     "title": "Password Generator",
     "desc": "Generate secure passwords to your rules",
     "type": "tools",
-    "url": "https://www.newon.app/ja/tools/password/",
+    "url": "https://newon.app/ja/tools/password/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1871,7 +1871,7 @@
     "title": "UUID Generator",
     "desc": "Generate UUID v4 instantly",
     "type": "tools",
-    "url": "https://www.newon.app/ja/tools/uuid/",
+    "url": "https://newon.app/ja/tools/uuid/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1885,7 +1885,7 @@
     "title": "JSON Formatter",
     "desc": "Format, minify, and validate JSON",
     "type": "tools",
-    "url": "https://www.newon.app/ja/tools/json/",
+    "url": "https://newon.app/ja/tools/json/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1899,7 +1899,7 @@
     "title": "Color Converter",
     "desc": "Convert HEX and RGB colors",
     "type": "tools",
-    "url": "https://www.newon.app/ja/tools/color/",
+    "url": "https://newon.app/ja/tools/color/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1913,7 +1913,7 @@
     "title": "Percentage Calculator",
     "desc": "Calculate percentages and change",
     "type": "tools",
-    "url": "https://www.newon.app/ja/tools/percent/",
+    "url": "https://newon.app/ja/tools/percent/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1927,7 +1927,7 @@
     "title": "Subscription Cost Calculator",
     "desc": "Sum subscription service costs",
     "type": "tools",
-    "url": "https://www.newon.app/ja/tools/subscription/",
+    "url": "https://newon.app/ja/tools/subscription/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1941,7 +1941,7 @@
     "title": "Date Calculator",
     "desc": "Calculate the span between two dates",
     "type": "tools",
-    "url": "https://www.newon.app/ja/tools/date/",
+    "url": "https://newon.app/ja/tools/date/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1955,7 +1955,7 @@
     "title": "UTM Builder",
     "desc": "Build campaign URLs with UTM parameters.",
     "type": "tools",
-    "url": "https://www.newon.app/ja/tools/utm/",
+    "url": "https://newon.app/ja/tools/utm/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1969,7 +1969,7 @@
     "title": "App Launch Checklist",
     "desc": "Pre-launch app checklist (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/ja/tools/app-launch-checklist/",
+    "url": "https://newon.app/ja/tools/app-launch-checklist/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1983,7 +1983,7 @@
     "title": "MVP Planner",
     "desc": "Scope and prioritize an MVP (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/ja/tools/mvp-planner/",
+    "url": "https://newon.app/ja/tools/mvp-planner/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -1997,7 +1997,7 @@
     "title": "App Pricing Calculator",
     "desc": "Model app and subscription pricing (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/ja/tools/app-pricing-calculator/",
+    "url": "https://newon.app/ja/tools/app-pricing-calculator/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2010,7 +2010,7 @@
   {
     "title": "products",
     "type": "page",
-    "url": "https://www.newon.app/ja/products/",
+    "url": "https://newon.app/ja/products/",
     "lang": "ja",
     "featured": true,
     "tags": [
@@ -2020,7 +2020,7 @@
   {
     "title": "ai",
     "type": "page",
-    "url": "https://www.newon.app/ja/ai/",
+    "url": "https://newon.app/ja/ai/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2030,7 +2030,7 @@
   {
     "title": "saas",
     "type": "page",
-    "url": "https://www.newon.app/ja/saas/",
+    "url": "https://newon.app/ja/saas/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2040,7 +2040,7 @@
   {
     "title": "games",
     "type": "page",
-    "url": "https://www.newon.app/ja/games/",
+    "url": "https://newon.app/ja/games/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2050,7 +2050,7 @@
   {
     "title": "business",
     "type": "page",
-    "url": "https://www.newon.app/ja/business/",
+    "url": "https://newon.app/ja/business/",
     "lang": "ja",
     "featured": true,
     "tags": [
@@ -2060,7 +2060,7 @@
   {
     "title": "tools",
     "type": "page",
-    "url": "https://www.newon.app/ja/tools/",
+    "url": "https://newon.app/ja/tools/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2070,7 +2070,7 @@
   {
     "title": "リソース",
     "type": "page",
-    "url": "https://www.newon.app/ja/resources/",
+    "url": "https://newon.app/ja/resources/",
     "lang": "ja",
     "featured": true,
     "tags": [
@@ -2080,7 +2080,7 @@
   {
     "title": "store",
     "type": "page",
-    "url": "https://www.newon.app/ja/resources/store/",
+    "url": "https://newon.app/ja/resources/store/",
     "lang": "ja",
     "featured": true,
     "tags": [
@@ -2091,7 +2091,7 @@
   {
     "title": "insights",
     "type": "page",
-    "url": "https://www.newon.app/ja/resources/insights/",
+    "url": "https://newon.app/ja/resources/insights/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2102,7 +2102,7 @@
   {
     "title": "blog",
     "type": "page",
-    "url": "https://www.newon.app/ja/resources/blog/",
+    "url": "https://newon.app/ja/resources/blog/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2113,7 +2113,7 @@
   {
     "title": "newsletter",
     "type": "page",
-    "url": "https://www.newon.app/ja/resources/newsletter/",
+    "url": "https://newon.app/ja/resources/newsletter/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2124,7 +2124,7 @@
   {
     "title": "education",
     "type": "page",
-    "url": "https://www.newon.app/ja/resources/education/",
+    "url": "https://newon.app/ja/resources/education/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2136,7 +2136,7 @@
     "title": "NEWON Project Starter Kit",
     "desc": "A five-document business kit: requirements, quotation, scope, contract draft, and delivery checklist.",
     "type": "store",
-    "url": "https://www.newon.app/ja/resources/store/newon-project-starter-kit/",
+    "url": "https://newon.app/ja/resources/store/newon-project-starter-kit/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2149,7 +2149,7 @@
     "title": "App Launch Kit",
     "desc": "Pre-launch checklist, store metadata, and launch schedule templates.",
     "type": "store",
-    "url": "https://www.newon.app/ja/resources/store/app-launch-kit/",
+    "url": "https://newon.app/ja/resources/store/app-launch-kit/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2162,7 +2162,7 @@
     "title": "MVP Planning Kit",
     "desc": "Worksheets from problem definition through MVP scope.",
     "type": "store",
-    "url": "https://www.newon.app/ja/resources/store/mvp-planning-kit/",
+    "url": "https://newon.app/ja/resources/store/mvp-planning-kit/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2175,7 +2175,7 @@
     "title": "Website Launch Checklist",
     "desc": "Pre-launch checklist for SEO, performance, content, and legal notices.",
     "type": "store",
-    "url": "https://www.newon.app/ja/resources/store/website-launch-checklist/",
+    "url": "https://newon.app/ja/resources/store/website-launch-checklist/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2188,7 +2188,7 @@
     "title": "Business Planning Workbook",
     "desc": "A workbook to structure problem, market, model, and execution plans.",
     "type": "store",
-    "url": "https://www.newon.app/ja/resources/store/business-planning-workbook/",
+    "url": "https://newon.app/ja/resources/store/business-planning-workbook/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2201,7 +2201,7 @@
     "title": "Product Research Template",
     "desc": "A product research template for interviews, hypotheses, and competitor notes.",
     "type": "store",
-    "url": "https://www.newon.app/ja/resources/store/product-research-template/",
+    "url": "https://newon.app/ja/resources/store/product-research-template/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2214,7 +2214,7 @@
     "title": "Founder Dashboard",
     "desc": "A founder dashboard template for metrics, tasks, and experiments.",
     "type": "store",
-    "url": "https://www.newon.app/ja/resources/store/founder-dashboard/",
+    "url": "https://newon.app/ja/resources/store/founder-dashboard/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2227,7 +2227,7 @@
     "title": "Product Roadmap Template",
     "desc": "A roadmap template organized by quarter and theme.",
     "type": "store",
-    "url": "https://www.newon.app/ja/resources/store/product-roadmap/",
+    "url": "https://newon.app/ja/resources/store/product-roadmap/",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2240,7 +2240,7 @@
     "title": "FROM IDEA TO MVP",
     "desc": "How to narrow an idea into a testable minimum product.",
     "type": "education",
-    "url": "https://www.newon.app/ja/resources/education/#idea-to-mvp",
+    "url": "https://newon.app/ja/resources/education/#idea-to-mvp",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2251,7 +2251,7 @@
     "title": "PRODUCT THINKING",
     "desc": "Seeing products through problems and user flows—not feature lists.",
     "type": "education",
-    "url": "https://www.newon.app/ja/resources/education/#product-thinking",
+    "url": "https://newon.app/ja/resources/education/#product-thinking",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2262,7 +2262,7 @@
     "title": "BUILDING WITH AI",
     "desc": "Practical patterns for shipping real products with AI as a partner.",
     "type": "education",
-    "url": "https://www.newon.app/ja/resources/education/#building-with-ai",
+    "url": "https://newon.app/ja/resources/education/#building-with-ai",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2273,7 +2273,7 @@
     "title": "APP LAUNCH BASICS",
     "desc": "Launch fundamentals: store listing, metadata, and early feedback.",
     "type": "education",
-    "url": "https://www.newon.app/ja/resources/education/#app-launch-basics",
+    "url": "https://newon.app/ja/resources/education/#app-launch-basics",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2284,7 +2284,7 @@
     "title": "VALIDATING IDEAS",
     "desc": "Ways to test a hypothesis quickly before building big.",
     "type": "education",
-    "url": "https://www.newon.app/ja/resources/education/#validating-ideas",
+    "url": "https://newon.app/ja/resources/education/#validating-ideas",
     "lang": "ja",
     "featured": false,
     "tags": [
@@ -2295,7 +2295,7 @@
     "title": "BabyLog",
     "desc": "BabyLog",
     "type": "apps",
-    "url": "https://www.newon.app/es/#babylog-app",
+    "url": "https://newon.app/es/#babylog-app",
     "lang": "es",
     "featured": true,
     "tags": [
@@ -2307,7 +2307,7 @@
     "title": "SAVY",
     "desc": "SAVY",
     "type": "apps",
-    "url": "https://www.newon.app/es/#savy-app",
+    "url": "https://newon.app/es/#savy-app",
     "lang": "es",
     "featured": true,
     "tags": [
@@ -2319,7 +2319,7 @@
     "title": "My World",
     "desc": "My World",
     "type": "apps",
-    "url": "https://www.newon.app/es/#myworld-app",
+    "url": "https://newon.app/es/#myworld-app",
     "lang": "es",
     "featured": true,
     "tags": [
@@ -2331,7 +2331,7 @@
     "title": "Pillmate",
     "desc": "Pillmate",
     "type": "apps",
-    "url": "https://www.newon.app/es/#pillmate-app",
+    "url": "https://newon.app/es/#pillmate-app",
     "lang": "es",
     "featured": true,
     "tags": [
@@ -2343,7 +2343,7 @@
     "title": "OX MONTH",
     "desc": "OX MONTH",
     "type": "apps",
-    "url": "https://www.newon.app/es/#ox-month",
+    "url": "https://newon.app/es/#ox-month",
     "lang": "es",
     "featured": true,
     "tags": [
@@ -2355,7 +2355,7 @@
     "title": "Newon+",
     "desc": "Newon+",
     "type": "apps",
-    "url": "https://www.newon.app/es/#newon-plus-app",
+    "url": "https://newon.app/es/#newon-plus-app",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2367,7 +2367,7 @@
     "title": "PetLog",
     "desc": "PetLog",
     "type": "apps",
-    "url": "https://www.newon.app/es/#petlog-app",
+    "url": "https://newon.app/es/#petlog-app",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2379,7 +2379,7 @@
     "title": "GoalUp",
     "desc": "GoalUp",
     "type": "apps",
-    "url": "https://www.newon.app/es/#goalup-app",
+    "url": "https://newon.app/es/#goalup-app",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2391,7 +2391,7 @@
     "title": "CountUp",
     "desc": "CountUp",
     "type": "apps",
-    "url": "https://www.newon.app/es/#countup-app",
+    "url": "https://newon.app/es/#countup-app",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2403,7 +2403,7 @@
     "title": "SubPing",
     "desc": "SubPing",
     "type": "apps",
-    "url": "https://www.newon.app/es/#subping-app",
+    "url": "https://newon.app/es/#subping-app",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2415,7 +2415,7 @@
     "title": "PiggyUp",
     "desc": "PiggyUp",
     "type": "apps",
-    "url": "https://www.newon.app/es/#piggyup-app",
+    "url": "https://newon.app/es/#piggyup-app",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2427,7 +2427,7 @@
     "title": "EatOn",
     "desc": "EatOn",
     "type": "apps",
-    "url": "https://www.newon.app/es/#eaton-app",
+    "url": "https://newon.app/es/#eaton-app",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2439,7 +2439,7 @@
     "title": "FitOn",
     "desc": "FitOn",
     "type": "apps",
-    "url": "https://www.newon.app/es/#fiton-app",
+    "url": "https://newon.app/es/#fiton-app",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2451,7 +2451,7 @@
     "title": "404: HUMAN",
     "desc": "",
     "type": "games",
-    "url": "https://www.newon.app/es/404-human/",
+    "url": "https://newon.app/es/404-human/",
     "lang": "es",
     "featured": true,
     "tags": [
@@ -2462,7 +2462,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/es/ai/products/",
+    "url": "https://newon.app/es/ai/products/",
     "lang": "es",
     "featured": true,
     "tags": [
@@ -2473,7 +2473,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/es/ai/products/",
+    "url": "https://newon.app/es/ai/products/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2484,7 +2484,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/es/ai/products/",
+    "url": "https://newon.app/es/ai/products/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2495,7 +2495,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/es/ai/products/",
+    "url": "https://newon.app/es/ai/products/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2506,7 +2506,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/es/saas/products/",
+    "url": "https://newon.app/es/saas/products/",
     "lang": "es",
     "featured": true,
     "tags": [
@@ -2517,7 +2517,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/es/saas/products/",
+    "url": "https://newon.app/es/saas/products/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2528,7 +2528,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/es/saas/products/",
+    "url": "https://newon.app/es/saas/products/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2539,7 +2539,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/es/saas/products/",
+    "url": "https://newon.app/es/saas/products/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2551,7 +2551,7 @@
     "title": "QR Code Generator",
     "desc": "Turn text and URLs into QR codes",
     "type": "tools",
-    "url": "https://www.newon.app/es/tools/qr/",
+    "url": "https://newon.app/es/tools/qr/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2565,7 +2565,7 @@
     "title": "Random Picker",
     "desc": "Pick one item from a list at random",
     "type": "tools",
-    "url": "https://www.newon.app/es/tools/random-picker/",
+    "url": "https://newon.app/es/tools/random-picker/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2579,7 +2579,7 @@
     "title": "Wheel Spinner",
     "desc": "Spin a wheel to pick an item",
     "type": "tools",
-    "url": "https://www.newon.app/es/tools/wheel/",
+    "url": "https://newon.app/es/tools/wheel/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2593,7 +2593,7 @@
     "title": "D-Day Calculator",
     "desc": "Count days to a target date as D− / D+.",
     "type": "tools",
-    "url": "https://www.newon.app/es/tools/dday/",
+    "url": "https://newon.app/es/tools/dday/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2607,7 +2607,7 @@
     "title": "Character Counter",
     "desc": "Count characters, characters without spaces, words, and lines.",
     "type": "tools",
-    "url": "https://www.newon.app/es/tools/counter/",
+    "url": "https://newon.app/es/tools/counter/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2621,7 +2621,7 @@
     "title": "Password Generator",
     "desc": "Generate secure passwords to your rules",
     "type": "tools",
-    "url": "https://www.newon.app/es/tools/password/",
+    "url": "https://newon.app/es/tools/password/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2635,7 +2635,7 @@
     "title": "UUID Generator",
     "desc": "Generate UUID v4 instantly",
     "type": "tools",
-    "url": "https://www.newon.app/es/tools/uuid/",
+    "url": "https://newon.app/es/tools/uuid/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2649,7 +2649,7 @@
     "title": "JSON Formatter",
     "desc": "Format, minify, and validate JSON",
     "type": "tools",
-    "url": "https://www.newon.app/es/tools/json/",
+    "url": "https://newon.app/es/tools/json/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2663,7 +2663,7 @@
     "title": "Color Converter",
     "desc": "Convert HEX and RGB colors",
     "type": "tools",
-    "url": "https://www.newon.app/es/tools/color/",
+    "url": "https://newon.app/es/tools/color/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2677,7 +2677,7 @@
     "title": "Percentage Calculator",
     "desc": "Calculate percentages and change",
     "type": "tools",
-    "url": "https://www.newon.app/es/tools/percent/",
+    "url": "https://newon.app/es/tools/percent/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2691,7 +2691,7 @@
     "title": "Subscription Cost Calculator",
     "desc": "Sum subscription service costs",
     "type": "tools",
-    "url": "https://www.newon.app/es/tools/subscription/",
+    "url": "https://newon.app/es/tools/subscription/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2705,7 +2705,7 @@
     "title": "Date Calculator",
     "desc": "Calculate the span between two dates",
     "type": "tools",
-    "url": "https://www.newon.app/es/tools/date/",
+    "url": "https://newon.app/es/tools/date/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2719,7 +2719,7 @@
     "title": "UTM Builder",
     "desc": "Build campaign URLs with UTM parameters.",
     "type": "tools",
-    "url": "https://www.newon.app/es/tools/utm/",
+    "url": "https://newon.app/es/tools/utm/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2733,7 +2733,7 @@
     "title": "App Launch Checklist",
     "desc": "Pre-launch app checklist (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/es/tools/app-launch-checklist/",
+    "url": "https://newon.app/es/tools/app-launch-checklist/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2747,7 +2747,7 @@
     "title": "MVP Planner",
     "desc": "Scope and prioritize an MVP (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/es/tools/mvp-planner/",
+    "url": "https://newon.app/es/tools/mvp-planner/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2761,7 +2761,7 @@
     "title": "App Pricing Calculator",
     "desc": "Model app and subscription pricing (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/es/tools/app-pricing-calculator/",
+    "url": "https://newon.app/es/tools/app-pricing-calculator/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2774,7 +2774,7 @@
   {
     "title": "products",
     "type": "page",
-    "url": "https://www.newon.app/es/products/",
+    "url": "https://newon.app/es/products/",
     "lang": "es",
     "featured": true,
     "tags": [
@@ -2784,7 +2784,7 @@
   {
     "title": "ai",
     "type": "page",
-    "url": "https://www.newon.app/es/ai/",
+    "url": "https://newon.app/es/ai/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2794,7 +2794,7 @@
   {
     "title": "saas",
     "type": "page",
-    "url": "https://www.newon.app/es/saas/",
+    "url": "https://newon.app/es/saas/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2804,7 +2804,7 @@
   {
     "title": "games",
     "type": "page",
-    "url": "https://www.newon.app/es/games/",
+    "url": "https://newon.app/es/games/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2814,7 +2814,7 @@
   {
     "title": "business",
     "type": "page",
-    "url": "https://www.newon.app/es/business/",
+    "url": "https://newon.app/es/business/",
     "lang": "es",
     "featured": true,
     "tags": [
@@ -2824,7 +2824,7 @@
   {
     "title": "tools",
     "type": "page",
-    "url": "https://www.newon.app/es/tools/",
+    "url": "https://newon.app/es/tools/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2834,7 +2834,7 @@
   {
     "title": "Recursos",
     "type": "page",
-    "url": "https://www.newon.app/es/resources/",
+    "url": "https://newon.app/es/resources/",
     "lang": "es",
     "featured": true,
     "tags": [
@@ -2844,7 +2844,7 @@
   {
     "title": "store",
     "type": "page",
-    "url": "https://www.newon.app/es/resources/store/",
+    "url": "https://newon.app/es/resources/store/",
     "lang": "es",
     "featured": true,
     "tags": [
@@ -2855,7 +2855,7 @@
   {
     "title": "insights",
     "type": "page",
-    "url": "https://www.newon.app/es/resources/insights/",
+    "url": "https://newon.app/es/resources/insights/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2866,7 +2866,7 @@
   {
     "title": "blog",
     "type": "page",
-    "url": "https://www.newon.app/es/resources/blog/",
+    "url": "https://newon.app/es/resources/blog/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2877,7 +2877,7 @@
   {
     "title": "newsletter",
     "type": "page",
-    "url": "https://www.newon.app/es/resources/newsletter/",
+    "url": "https://newon.app/es/resources/newsletter/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2888,7 +2888,7 @@
   {
     "title": "education",
     "type": "page",
-    "url": "https://www.newon.app/es/resources/education/",
+    "url": "https://newon.app/es/resources/education/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2900,7 +2900,7 @@
     "title": "NEWON Project Starter Kit",
     "desc": "A five-document business kit: requirements, quotation, scope, contract draft, and delivery checklist.",
     "type": "store",
-    "url": "https://www.newon.app/es/resources/store/newon-project-starter-kit/",
+    "url": "https://newon.app/es/resources/store/newon-project-starter-kit/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2913,7 +2913,7 @@
     "title": "App Launch Kit",
     "desc": "Pre-launch checklist, store metadata, and launch schedule templates.",
     "type": "store",
-    "url": "https://www.newon.app/es/resources/store/app-launch-kit/",
+    "url": "https://newon.app/es/resources/store/app-launch-kit/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2926,7 +2926,7 @@
     "title": "MVP Planning Kit",
     "desc": "Worksheets from problem definition through MVP scope.",
     "type": "store",
-    "url": "https://www.newon.app/es/resources/store/mvp-planning-kit/",
+    "url": "https://newon.app/es/resources/store/mvp-planning-kit/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2939,7 +2939,7 @@
     "title": "Website Launch Checklist",
     "desc": "Pre-launch checklist for SEO, performance, content, and legal notices.",
     "type": "store",
-    "url": "https://www.newon.app/es/resources/store/website-launch-checklist/",
+    "url": "https://newon.app/es/resources/store/website-launch-checklist/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2952,7 +2952,7 @@
     "title": "Business Planning Workbook",
     "desc": "A workbook to structure problem, market, model, and execution plans.",
     "type": "store",
-    "url": "https://www.newon.app/es/resources/store/business-planning-workbook/",
+    "url": "https://newon.app/es/resources/store/business-planning-workbook/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2965,7 +2965,7 @@
     "title": "Product Research Template",
     "desc": "A product research template for interviews, hypotheses, and competitor notes.",
     "type": "store",
-    "url": "https://www.newon.app/es/resources/store/product-research-template/",
+    "url": "https://newon.app/es/resources/store/product-research-template/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2978,7 +2978,7 @@
     "title": "Founder Dashboard",
     "desc": "A founder dashboard template for metrics, tasks, and experiments.",
     "type": "store",
-    "url": "https://www.newon.app/es/resources/store/founder-dashboard/",
+    "url": "https://newon.app/es/resources/store/founder-dashboard/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -2991,7 +2991,7 @@
     "title": "Product Roadmap Template",
     "desc": "A roadmap template organized by quarter and theme.",
     "type": "store",
-    "url": "https://www.newon.app/es/resources/store/product-roadmap/",
+    "url": "https://newon.app/es/resources/store/product-roadmap/",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -3004,7 +3004,7 @@
     "title": "FROM IDEA TO MVP",
     "desc": "How to narrow an idea into a testable minimum product.",
     "type": "education",
-    "url": "https://www.newon.app/es/resources/education/#idea-to-mvp",
+    "url": "https://newon.app/es/resources/education/#idea-to-mvp",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -3015,7 +3015,7 @@
     "title": "PRODUCT THINKING",
     "desc": "Seeing products through problems and user flows—not feature lists.",
     "type": "education",
-    "url": "https://www.newon.app/es/resources/education/#product-thinking",
+    "url": "https://newon.app/es/resources/education/#product-thinking",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -3026,7 +3026,7 @@
     "title": "BUILDING WITH AI",
     "desc": "Practical patterns for shipping real products with AI as a partner.",
     "type": "education",
-    "url": "https://www.newon.app/es/resources/education/#building-with-ai",
+    "url": "https://newon.app/es/resources/education/#building-with-ai",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -3037,7 +3037,7 @@
     "title": "APP LAUNCH BASICS",
     "desc": "Launch fundamentals: store listing, metadata, and early feedback.",
     "type": "education",
-    "url": "https://www.newon.app/es/resources/education/#app-launch-basics",
+    "url": "https://newon.app/es/resources/education/#app-launch-basics",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -3048,7 +3048,7 @@
     "title": "VALIDATING IDEAS",
     "desc": "Ways to test a hypothesis quickly before building big.",
     "type": "education",
-    "url": "https://www.newon.app/es/resources/education/#validating-ideas",
+    "url": "https://newon.app/es/resources/education/#validating-ideas",
     "lang": "es",
     "featured": false,
     "tags": [
@@ -3059,7 +3059,7 @@
     "title": "BabyLog",
     "desc": "BabyLog",
     "type": "apps",
-    "url": "https://www.newon.app/pt-br/#babylog-app",
+    "url": "https://newon.app/pt-br/#babylog-app",
     "lang": "pt-br",
     "featured": true,
     "tags": [
@@ -3071,7 +3071,7 @@
     "title": "SAVY",
     "desc": "SAVY",
     "type": "apps",
-    "url": "https://www.newon.app/pt-br/#savy-app",
+    "url": "https://newon.app/pt-br/#savy-app",
     "lang": "pt-br",
     "featured": true,
     "tags": [
@@ -3083,7 +3083,7 @@
     "title": "My World",
     "desc": "My World",
     "type": "apps",
-    "url": "https://www.newon.app/pt-br/#myworld-app",
+    "url": "https://newon.app/pt-br/#myworld-app",
     "lang": "pt-br",
     "featured": true,
     "tags": [
@@ -3095,7 +3095,7 @@
     "title": "Pillmate",
     "desc": "Pillmate",
     "type": "apps",
-    "url": "https://www.newon.app/pt-br/#pillmate-app",
+    "url": "https://newon.app/pt-br/#pillmate-app",
     "lang": "pt-br",
     "featured": true,
     "tags": [
@@ -3107,7 +3107,7 @@
     "title": "OX MONTH",
     "desc": "OX MONTH",
     "type": "apps",
-    "url": "https://www.newon.app/pt-br/#ox-month",
+    "url": "https://newon.app/pt-br/#ox-month",
     "lang": "pt-br",
     "featured": true,
     "tags": [
@@ -3119,7 +3119,7 @@
     "title": "Newon+",
     "desc": "Newon+",
     "type": "apps",
-    "url": "https://www.newon.app/pt-br/#newon-plus-app",
+    "url": "https://newon.app/pt-br/#newon-plus-app",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3131,7 +3131,7 @@
     "title": "PetLog",
     "desc": "PetLog",
     "type": "apps",
-    "url": "https://www.newon.app/pt-br/#petlog-app",
+    "url": "https://newon.app/pt-br/#petlog-app",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3143,7 +3143,7 @@
     "title": "GoalUp",
     "desc": "GoalUp",
     "type": "apps",
-    "url": "https://www.newon.app/pt-br/#goalup-app",
+    "url": "https://newon.app/pt-br/#goalup-app",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3155,7 +3155,7 @@
     "title": "CountUp",
     "desc": "CountUp",
     "type": "apps",
-    "url": "https://www.newon.app/pt-br/#countup-app",
+    "url": "https://newon.app/pt-br/#countup-app",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3167,7 +3167,7 @@
     "title": "SubPing",
     "desc": "SubPing",
     "type": "apps",
-    "url": "https://www.newon.app/pt-br/#subping-app",
+    "url": "https://newon.app/pt-br/#subping-app",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3179,7 +3179,7 @@
     "title": "PiggyUp",
     "desc": "PiggyUp",
     "type": "apps",
-    "url": "https://www.newon.app/pt-br/#piggyup-app",
+    "url": "https://newon.app/pt-br/#piggyup-app",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3191,7 +3191,7 @@
     "title": "EatOn",
     "desc": "EatOn",
     "type": "apps",
-    "url": "https://www.newon.app/pt-br/#eaton-app",
+    "url": "https://newon.app/pt-br/#eaton-app",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3203,7 +3203,7 @@
     "title": "FitOn",
     "desc": "FitOn",
     "type": "apps",
-    "url": "https://www.newon.app/pt-br/#fiton-app",
+    "url": "https://newon.app/pt-br/#fiton-app",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3215,7 +3215,7 @@
     "title": "404: HUMAN",
     "desc": "",
     "type": "games",
-    "url": "https://www.newon.app/pt-br/404-human/",
+    "url": "https://newon.app/pt-br/404-human/",
     "lang": "pt-br",
     "featured": true,
     "tags": [
@@ -3226,7 +3226,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/pt-br/ai/products/",
+    "url": "https://newon.app/pt-br/ai/products/",
     "lang": "pt-br",
     "featured": true,
     "tags": [
@@ -3237,7 +3237,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/pt-br/ai/products/",
+    "url": "https://newon.app/pt-br/ai/products/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3248,7 +3248,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/pt-br/ai/products/",
+    "url": "https://newon.app/pt-br/ai/products/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3259,7 +3259,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/pt-br/ai/products/",
+    "url": "https://newon.app/pt-br/ai/products/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3270,7 +3270,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/pt-br/saas/products/",
+    "url": "https://newon.app/pt-br/saas/products/",
     "lang": "pt-br",
     "featured": true,
     "tags": [
@@ -3281,7 +3281,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/pt-br/saas/products/",
+    "url": "https://newon.app/pt-br/saas/products/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3292,7 +3292,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/pt-br/saas/products/",
+    "url": "https://newon.app/pt-br/saas/products/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3303,7 +3303,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/pt-br/saas/products/",
+    "url": "https://newon.app/pt-br/saas/products/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3315,7 +3315,7 @@
     "title": "QR Code Generator",
     "desc": "Turn text and URLs into QR codes",
     "type": "tools",
-    "url": "https://www.newon.app/pt-br/tools/qr/",
+    "url": "https://newon.app/pt-br/tools/qr/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3329,7 +3329,7 @@
     "title": "Random Picker",
     "desc": "Pick one item from a list at random",
     "type": "tools",
-    "url": "https://www.newon.app/pt-br/tools/random-picker/",
+    "url": "https://newon.app/pt-br/tools/random-picker/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3343,7 +3343,7 @@
     "title": "Wheel Spinner",
     "desc": "Spin a wheel to pick an item",
     "type": "tools",
-    "url": "https://www.newon.app/pt-br/tools/wheel/",
+    "url": "https://newon.app/pt-br/tools/wheel/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3357,7 +3357,7 @@
     "title": "D-Day Calculator",
     "desc": "Count days to a target date as D− / D+.",
     "type": "tools",
-    "url": "https://www.newon.app/pt-br/tools/dday/",
+    "url": "https://newon.app/pt-br/tools/dday/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3371,7 +3371,7 @@
     "title": "Character Counter",
     "desc": "Count characters, characters without spaces, words, and lines.",
     "type": "tools",
-    "url": "https://www.newon.app/pt-br/tools/counter/",
+    "url": "https://newon.app/pt-br/tools/counter/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3385,7 +3385,7 @@
     "title": "Password Generator",
     "desc": "Generate secure passwords to your rules",
     "type": "tools",
-    "url": "https://www.newon.app/pt-br/tools/password/",
+    "url": "https://newon.app/pt-br/tools/password/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3399,7 +3399,7 @@
     "title": "UUID Generator",
     "desc": "Generate UUID v4 instantly",
     "type": "tools",
-    "url": "https://www.newon.app/pt-br/tools/uuid/",
+    "url": "https://newon.app/pt-br/tools/uuid/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3413,7 +3413,7 @@
     "title": "JSON Formatter",
     "desc": "Format, minify, and validate JSON",
     "type": "tools",
-    "url": "https://www.newon.app/pt-br/tools/json/",
+    "url": "https://newon.app/pt-br/tools/json/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3427,7 +3427,7 @@
     "title": "Color Converter",
     "desc": "Convert HEX and RGB colors",
     "type": "tools",
-    "url": "https://www.newon.app/pt-br/tools/color/",
+    "url": "https://newon.app/pt-br/tools/color/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3441,7 +3441,7 @@
     "title": "Percentage Calculator",
     "desc": "Calculate percentages and change",
     "type": "tools",
-    "url": "https://www.newon.app/pt-br/tools/percent/",
+    "url": "https://newon.app/pt-br/tools/percent/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3455,7 +3455,7 @@
     "title": "Subscription Cost Calculator",
     "desc": "Sum subscription service costs",
     "type": "tools",
-    "url": "https://www.newon.app/pt-br/tools/subscription/",
+    "url": "https://newon.app/pt-br/tools/subscription/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3469,7 +3469,7 @@
     "title": "Date Calculator",
     "desc": "Calculate the span between two dates",
     "type": "tools",
-    "url": "https://www.newon.app/pt-br/tools/date/",
+    "url": "https://newon.app/pt-br/tools/date/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3483,7 +3483,7 @@
     "title": "UTM Builder",
     "desc": "Build campaign URLs with UTM parameters.",
     "type": "tools",
-    "url": "https://www.newon.app/pt-br/tools/utm/",
+    "url": "https://newon.app/pt-br/tools/utm/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3497,7 +3497,7 @@
     "title": "App Launch Checklist",
     "desc": "Pre-launch app checklist (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/pt-br/tools/app-launch-checklist/",
+    "url": "https://newon.app/pt-br/tools/app-launch-checklist/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3511,7 +3511,7 @@
     "title": "MVP Planner",
     "desc": "Scope and prioritize an MVP (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/pt-br/tools/mvp-planner/",
+    "url": "https://newon.app/pt-br/tools/mvp-planner/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3525,7 +3525,7 @@
     "title": "App Pricing Calculator",
     "desc": "Model app and subscription pricing (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/pt-br/tools/app-pricing-calculator/",
+    "url": "https://newon.app/pt-br/tools/app-pricing-calculator/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3538,7 +3538,7 @@
   {
     "title": "products",
     "type": "page",
-    "url": "https://www.newon.app/pt-br/products/",
+    "url": "https://newon.app/pt-br/products/",
     "lang": "pt-br",
     "featured": true,
     "tags": [
@@ -3548,7 +3548,7 @@
   {
     "title": "ai",
     "type": "page",
-    "url": "https://www.newon.app/pt-br/ai/",
+    "url": "https://newon.app/pt-br/ai/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3558,7 +3558,7 @@
   {
     "title": "saas",
     "type": "page",
-    "url": "https://www.newon.app/pt-br/saas/",
+    "url": "https://newon.app/pt-br/saas/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3568,7 +3568,7 @@
   {
     "title": "games",
     "type": "page",
-    "url": "https://www.newon.app/pt-br/games/",
+    "url": "https://newon.app/pt-br/games/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3578,7 +3578,7 @@
   {
     "title": "business",
     "type": "page",
-    "url": "https://www.newon.app/pt-br/business/",
+    "url": "https://newon.app/pt-br/business/",
     "lang": "pt-br",
     "featured": true,
     "tags": [
@@ -3588,7 +3588,7 @@
   {
     "title": "tools",
     "type": "page",
-    "url": "https://www.newon.app/pt-br/tools/",
+    "url": "https://newon.app/pt-br/tools/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3598,7 +3598,7 @@
   {
     "title": "Recursos",
     "type": "page",
-    "url": "https://www.newon.app/pt-br/resources/",
+    "url": "https://newon.app/pt-br/resources/",
     "lang": "pt-br",
     "featured": true,
     "tags": [
@@ -3608,7 +3608,7 @@
   {
     "title": "store",
     "type": "page",
-    "url": "https://www.newon.app/pt-br/resources/store/",
+    "url": "https://newon.app/pt-br/resources/store/",
     "lang": "pt-br",
     "featured": true,
     "tags": [
@@ -3619,7 +3619,7 @@
   {
     "title": "insights",
     "type": "page",
-    "url": "https://www.newon.app/pt-br/resources/insights/",
+    "url": "https://newon.app/pt-br/resources/insights/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3630,7 +3630,7 @@
   {
     "title": "blog",
     "type": "page",
-    "url": "https://www.newon.app/pt-br/resources/blog/",
+    "url": "https://newon.app/pt-br/resources/blog/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3641,7 +3641,7 @@
   {
     "title": "newsletter",
     "type": "page",
-    "url": "https://www.newon.app/pt-br/resources/newsletter/",
+    "url": "https://newon.app/pt-br/resources/newsletter/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3652,7 +3652,7 @@
   {
     "title": "education",
     "type": "page",
-    "url": "https://www.newon.app/pt-br/resources/education/",
+    "url": "https://newon.app/pt-br/resources/education/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3664,7 +3664,7 @@
     "title": "NEWON Project Starter Kit",
     "desc": "A five-document business kit: requirements, quotation, scope, contract draft, and delivery checklist.",
     "type": "store",
-    "url": "https://www.newon.app/pt-br/resources/store/newon-project-starter-kit/",
+    "url": "https://newon.app/pt-br/resources/store/newon-project-starter-kit/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3677,7 +3677,7 @@
     "title": "App Launch Kit",
     "desc": "Pre-launch checklist, store metadata, and launch schedule templates.",
     "type": "store",
-    "url": "https://www.newon.app/pt-br/resources/store/app-launch-kit/",
+    "url": "https://newon.app/pt-br/resources/store/app-launch-kit/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3690,7 +3690,7 @@
     "title": "MVP Planning Kit",
     "desc": "Worksheets from problem definition through MVP scope.",
     "type": "store",
-    "url": "https://www.newon.app/pt-br/resources/store/mvp-planning-kit/",
+    "url": "https://newon.app/pt-br/resources/store/mvp-planning-kit/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3703,7 +3703,7 @@
     "title": "Website Launch Checklist",
     "desc": "Pre-launch checklist for SEO, performance, content, and legal notices.",
     "type": "store",
-    "url": "https://www.newon.app/pt-br/resources/store/website-launch-checklist/",
+    "url": "https://newon.app/pt-br/resources/store/website-launch-checklist/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3716,7 +3716,7 @@
     "title": "Business Planning Workbook",
     "desc": "A workbook to structure problem, market, model, and execution plans.",
     "type": "store",
-    "url": "https://www.newon.app/pt-br/resources/store/business-planning-workbook/",
+    "url": "https://newon.app/pt-br/resources/store/business-planning-workbook/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3729,7 +3729,7 @@
     "title": "Product Research Template",
     "desc": "A product research template for interviews, hypotheses, and competitor notes.",
     "type": "store",
-    "url": "https://www.newon.app/pt-br/resources/store/product-research-template/",
+    "url": "https://newon.app/pt-br/resources/store/product-research-template/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3742,7 +3742,7 @@
     "title": "Founder Dashboard",
     "desc": "A founder dashboard template for metrics, tasks, and experiments.",
     "type": "store",
-    "url": "https://www.newon.app/pt-br/resources/store/founder-dashboard/",
+    "url": "https://newon.app/pt-br/resources/store/founder-dashboard/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3755,7 +3755,7 @@
     "title": "Product Roadmap Template",
     "desc": "A roadmap template organized by quarter and theme.",
     "type": "store",
-    "url": "https://www.newon.app/pt-br/resources/store/product-roadmap/",
+    "url": "https://newon.app/pt-br/resources/store/product-roadmap/",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3768,7 +3768,7 @@
     "title": "FROM IDEA TO MVP",
     "desc": "How to narrow an idea into a testable minimum product.",
     "type": "education",
-    "url": "https://www.newon.app/pt-br/resources/education/#idea-to-mvp",
+    "url": "https://newon.app/pt-br/resources/education/#idea-to-mvp",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3779,7 +3779,7 @@
     "title": "PRODUCT THINKING",
     "desc": "Seeing products through problems and user flows—not feature lists.",
     "type": "education",
-    "url": "https://www.newon.app/pt-br/resources/education/#product-thinking",
+    "url": "https://newon.app/pt-br/resources/education/#product-thinking",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3790,7 +3790,7 @@
     "title": "BUILDING WITH AI",
     "desc": "Practical patterns for shipping real products with AI as a partner.",
     "type": "education",
-    "url": "https://www.newon.app/pt-br/resources/education/#building-with-ai",
+    "url": "https://newon.app/pt-br/resources/education/#building-with-ai",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3801,7 +3801,7 @@
     "title": "APP LAUNCH BASICS",
     "desc": "Launch fundamentals: store listing, metadata, and early feedback.",
     "type": "education",
-    "url": "https://www.newon.app/pt-br/resources/education/#app-launch-basics",
+    "url": "https://newon.app/pt-br/resources/education/#app-launch-basics",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3812,7 +3812,7 @@
     "title": "VALIDATING IDEAS",
     "desc": "Ways to test a hypothesis quickly before building big.",
     "type": "education",
-    "url": "https://www.newon.app/pt-br/resources/education/#validating-ideas",
+    "url": "https://newon.app/pt-br/resources/education/#validating-ideas",
     "lang": "pt-br",
     "featured": false,
     "tags": [
@@ -3823,7 +3823,7 @@
     "title": "BabyLog",
     "desc": "BabyLog",
     "type": "apps",
-    "url": "https://www.newon.app/fr/#babylog-app",
+    "url": "https://newon.app/fr/#babylog-app",
     "lang": "fr",
     "featured": true,
     "tags": [
@@ -3835,7 +3835,7 @@
     "title": "SAVY",
     "desc": "SAVY",
     "type": "apps",
-    "url": "https://www.newon.app/fr/#savy-app",
+    "url": "https://newon.app/fr/#savy-app",
     "lang": "fr",
     "featured": true,
     "tags": [
@@ -3847,7 +3847,7 @@
     "title": "My World",
     "desc": "My World",
     "type": "apps",
-    "url": "https://www.newon.app/fr/#myworld-app",
+    "url": "https://newon.app/fr/#myworld-app",
     "lang": "fr",
     "featured": true,
     "tags": [
@@ -3859,7 +3859,7 @@
     "title": "Pillmate",
     "desc": "Pillmate",
     "type": "apps",
-    "url": "https://www.newon.app/fr/#pillmate-app",
+    "url": "https://newon.app/fr/#pillmate-app",
     "lang": "fr",
     "featured": true,
     "tags": [
@@ -3871,7 +3871,7 @@
     "title": "OX MONTH",
     "desc": "OX MONTH",
     "type": "apps",
-    "url": "https://www.newon.app/fr/#ox-month",
+    "url": "https://newon.app/fr/#ox-month",
     "lang": "fr",
     "featured": true,
     "tags": [
@@ -3883,7 +3883,7 @@
     "title": "Newon+",
     "desc": "Newon+",
     "type": "apps",
-    "url": "https://www.newon.app/fr/#newon-plus-app",
+    "url": "https://newon.app/fr/#newon-plus-app",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -3895,7 +3895,7 @@
     "title": "PetLog",
     "desc": "PetLog",
     "type": "apps",
-    "url": "https://www.newon.app/fr/#petlog-app",
+    "url": "https://newon.app/fr/#petlog-app",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -3907,7 +3907,7 @@
     "title": "GoalUp",
     "desc": "GoalUp",
     "type": "apps",
-    "url": "https://www.newon.app/fr/#goalup-app",
+    "url": "https://newon.app/fr/#goalup-app",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -3919,7 +3919,7 @@
     "title": "CountUp",
     "desc": "CountUp",
     "type": "apps",
-    "url": "https://www.newon.app/fr/#countup-app",
+    "url": "https://newon.app/fr/#countup-app",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -3931,7 +3931,7 @@
     "title": "SubPing",
     "desc": "SubPing",
     "type": "apps",
-    "url": "https://www.newon.app/fr/#subping-app",
+    "url": "https://newon.app/fr/#subping-app",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -3943,7 +3943,7 @@
     "title": "PiggyUp",
     "desc": "PiggyUp",
     "type": "apps",
-    "url": "https://www.newon.app/fr/#piggyup-app",
+    "url": "https://newon.app/fr/#piggyup-app",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -3955,7 +3955,7 @@
     "title": "EatOn",
     "desc": "EatOn",
     "type": "apps",
-    "url": "https://www.newon.app/fr/#eaton-app",
+    "url": "https://newon.app/fr/#eaton-app",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -3967,7 +3967,7 @@
     "title": "FitOn",
     "desc": "FitOn",
     "type": "apps",
-    "url": "https://www.newon.app/fr/#fiton-app",
+    "url": "https://newon.app/fr/#fiton-app",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -3979,7 +3979,7 @@
     "title": "404: HUMAN",
     "desc": "",
     "type": "games",
-    "url": "https://www.newon.app/fr/404-human/",
+    "url": "https://newon.app/fr/404-human/",
     "lang": "fr",
     "featured": true,
     "tags": [
@@ -3990,7 +3990,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/fr/ai/products/",
+    "url": "https://newon.app/fr/ai/products/",
     "lang": "fr",
     "featured": true,
     "tags": [
@@ -4001,7 +4001,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/fr/ai/products/",
+    "url": "https://newon.app/fr/ai/products/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4012,7 +4012,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/fr/ai/products/",
+    "url": "https://newon.app/fr/ai/products/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4023,7 +4023,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/fr/ai/products/",
+    "url": "https://newon.app/fr/ai/products/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4034,7 +4034,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/fr/saas/products/",
+    "url": "https://newon.app/fr/saas/products/",
     "lang": "fr",
     "featured": true,
     "tags": [
@@ -4045,7 +4045,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/fr/saas/products/",
+    "url": "https://newon.app/fr/saas/products/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4056,7 +4056,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/fr/saas/products/",
+    "url": "https://newon.app/fr/saas/products/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4067,7 +4067,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/fr/saas/products/",
+    "url": "https://newon.app/fr/saas/products/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4079,7 +4079,7 @@
     "title": "QR Code Generator",
     "desc": "Turn text and URLs into QR codes",
     "type": "tools",
-    "url": "https://www.newon.app/fr/tools/qr/",
+    "url": "https://newon.app/fr/tools/qr/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4093,7 +4093,7 @@
     "title": "Random Picker",
     "desc": "Pick one item from a list at random",
     "type": "tools",
-    "url": "https://www.newon.app/fr/tools/random-picker/",
+    "url": "https://newon.app/fr/tools/random-picker/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4107,7 +4107,7 @@
     "title": "Wheel Spinner",
     "desc": "Spin a wheel to pick an item",
     "type": "tools",
-    "url": "https://www.newon.app/fr/tools/wheel/",
+    "url": "https://newon.app/fr/tools/wheel/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4121,7 +4121,7 @@
     "title": "D-Day Calculator",
     "desc": "Count days to a target date as D− / D+.",
     "type": "tools",
-    "url": "https://www.newon.app/fr/tools/dday/",
+    "url": "https://newon.app/fr/tools/dday/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4135,7 +4135,7 @@
     "title": "Character Counter",
     "desc": "Count characters, characters without spaces, words, and lines.",
     "type": "tools",
-    "url": "https://www.newon.app/fr/tools/counter/",
+    "url": "https://newon.app/fr/tools/counter/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4149,7 +4149,7 @@
     "title": "Password Generator",
     "desc": "Generate secure passwords to your rules",
     "type": "tools",
-    "url": "https://www.newon.app/fr/tools/password/",
+    "url": "https://newon.app/fr/tools/password/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4163,7 +4163,7 @@
     "title": "UUID Generator",
     "desc": "Generate UUID v4 instantly",
     "type": "tools",
-    "url": "https://www.newon.app/fr/tools/uuid/",
+    "url": "https://newon.app/fr/tools/uuid/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4177,7 +4177,7 @@
     "title": "JSON Formatter",
     "desc": "Format, minify, and validate JSON",
     "type": "tools",
-    "url": "https://www.newon.app/fr/tools/json/",
+    "url": "https://newon.app/fr/tools/json/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4191,7 +4191,7 @@
     "title": "Color Converter",
     "desc": "Convert HEX and RGB colors",
     "type": "tools",
-    "url": "https://www.newon.app/fr/tools/color/",
+    "url": "https://newon.app/fr/tools/color/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4205,7 +4205,7 @@
     "title": "Percentage Calculator",
     "desc": "Calculate percentages and change",
     "type": "tools",
-    "url": "https://www.newon.app/fr/tools/percent/",
+    "url": "https://newon.app/fr/tools/percent/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4219,7 +4219,7 @@
     "title": "Subscription Cost Calculator",
     "desc": "Sum subscription service costs",
     "type": "tools",
-    "url": "https://www.newon.app/fr/tools/subscription/",
+    "url": "https://newon.app/fr/tools/subscription/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4233,7 +4233,7 @@
     "title": "Date Calculator",
     "desc": "Calculate the span between two dates",
     "type": "tools",
-    "url": "https://www.newon.app/fr/tools/date/",
+    "url": "https://newon.app/fr/tools/date/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4247,7 +4247,7 @@
     "title": "UTM Builder",
     "desc": "Build campaign URLs with UTM parameters.",
     "type": "tools",
-    "url": "https://www.newon.app/fr/tools/utm/",
+    "url": "https://newon.app/fr/tools/utm/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4261,7 +4261,7 @@
     "title": "App Launch Checklist",
     "desc": "Pre-launch app checklist (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/fr/tools/app-launch-checklist/",
+    "url": "https://newon.app/fr/tools/app-launch-checklist/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4275,7 +4275,7 @@
     "title": "MVP Planner",
     "desc": "Scope and prioritize an MVP (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/fr/tools/mvp-planner/",
+    "url": "https://newon.app/fr/tools/mvp-planner/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4289,7 +4289,7 @@
     "title": "App Pricing Calculator",
     "desc": "Model app and subscription pricing (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/fr/tools/app-pricing-calculator/",
+    "url": "https://newon.app/fr/tools/app-pricing-calculator/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4302,7 +4302,7 @@
   {
     "title": "products",
     "type": "page",
-    "url": "https://www.newon.app/fr/products/",
+    "url": "https://newon.app/fr/products/",
     "lang": "fr",
     "featured": true,
     "tags": [
@@ -4312,7 +4312,7 @@
   {
     "title": "ai",
     "type": "page",
-    "url": "https://www.newon.app/fr/ai/",
+    "url": "https://newon.app/fr/ai/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4322,7 +4322,7 @@
   {
     "title": "saas",
     "type": "page",
-    "url": "https://www.newon.app/fr/saas/",
+    "url": "https://newon.app/fr/saas/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4332,7 +4332,7 @@
   {
     "title": "games",
     "type": "page",
-    "url": "https://www.newon.app/fr/games/",
+    "url": "https://newon.app/fr/games/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4342,7 +4342,7 @@
   {
     "title": "business",
     "type": "page",
-    "url": "https://www.newon.app/fr/business/",
+    "url": "https://newon.app/fr/business/",
     "lang": "fr",
     "featured": true,
     "tags": [
@@ -4352,7 +4352,7 @@
   {
     "title": "tools",
     "type": "page",
-    "url": "https://www.newon.app/fr/tools/",
+    "url": "https://newon.app/fr/tools/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4362,7 +4362,7 @@
   {
     "title": "Ressources",
     "type": "page",
-    "url": "https://www.newon.app/fr/resources/",
+    "url": "https://newon.app/fr/resources/",
     "lang": "fr",
     "featured": true,
     "tags": [
@@ -4372,7 +4372,7 @@
   {
     "title": "store",
     "type": "page",
-    "url": "https://www.newon.app/fr/resources/store/",
+    "url": "https://newon.app/fr/resources/store/",
     "lang": "fr",
     "featured": true,
     "tags": [
@@ -4383,7 +4383,7 @@
   {
     "title": "insights",
     "type": "page",
-    "url": "https://www.newon.app/fr/resources/insights/",
+    "url": "https://newon.app/fr/resources/insights/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4394,7 +4394,7 @@
   {
     "title": "blog",
     "type": "page",
-    "url": "https://www.newon.app/fr/resources/blog/",
+    "url": "https://newon.app/fr/resources/blog/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4405,7 +4405,7 @@
   {
     "title": "newsletter",
     "type": "page",
-    "url": "https://www.newon.app/fr/resources/newsletter/",
+    "url": "https://newon.app/fr/resources/newsletter/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4416,7 +4416,7 @@
   {
     "title": "education",
     "type": "page",
-    "url": "https://www.newon.app/fr/resources/education/",
+    "url": "https://newon.app/fr/resources/education/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4428,7 +4428,7 @@
     "title": "NEWON Project Starter Kit",
     "desc": "A five-document business kit: requirements, quotation, scope, contract draft, and delivery checklist.",
     "type": "store",
-    "url": "https://www.newon.app/fr/resources/store/newon-project-starter-kit/",
+    "url": "https://newon.app/fr/resources/store/newon-project-starter-kit/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4441,7 +4441,7 @@
     "title": "App Launch Kit",
     "desc": "Pre-launch checklist, store metadata, and launch schedule templates.",
     "type": "store",
-    "url": "https://www.newon.app/fr/resources/store/app-launch-kit/",
+    "url": "https://newon.app/fr/resources/store/app-launch-kit/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4454,7 +4454,7 @@
     "title": "MVP Planning Kit",
     "desc": "Worksheets from problem definition through MVP scope.",
     "type": "store",
-    "url": "https://www.newon.app/fr/resources/store/mvp-planning-kit/",
+    "url": "https://newon.app/fr/resources/store/mvp-planning-kit/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4467,7 +4467,7 @@
     "title": "Website Launch Checklist",
     "desc": "Pre-launch checklist for SEO, performance, content, and legal notices.",
     "type": "store",
-    "url": "https://www.newon.app/fr/resources/store/website-launch-checklist/",
+    "url": "https://newon.app/fr/resources/store/website-launch-checklist/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4480,7 +4480,7 @@
     "title": "Business Planning Workbook",
     "desc": "A workbook to structure problem, market, model, and execution plans.",
     "type": "store",
-    "url": "https://www.newon.app/fr/resources/store/business-planning-workbook/",
+    "url": "https://newon.app/fr/resources/store/business-planning-workbook/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4493,7 +4493,7 @@
     "title": "Product Research Template",
     "desc": "A product research template for interviews, hypotheses, and competitor notes.",
     "type": "store",
-    "url": "https://www.newon.app/fr/resources/store/product-research-template/",
+    "url": "https://newon.app/fr/resources/store/product-research-template/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4506,7 +4506,7 @@
     "title": "Founder Dashboard",
     "desc": "A founder dashboard template for metrics, tasks, and experiments.",
     "type": "store",
-    "url": "https://www.newon.app/fr/resources/store/founder-dashboard/",
+    "url": "https://newon.app/fr/resources/store/founder-dashboard/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4519,7 +4519,7 @@
     "title": "Product Roadmap Template",
     "desc": "A roadmap template organized by quarter and theme.",
     "type": "store",
-    "url": "https://www.newon.app/fr/resources/store/product-roadmap/",
+    "url": "https://newon.app/fr/resources/store/product-roadmap/",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4532,7 +4532,7 @@
     "title": "FROM IDEA TO MVP",
     "desc": "How to narrow an idea into a testable minimum product.",
     "type": "education",
-    "url": "https://www.newon.app/fr/resources/education/#idea-to-mvp",
+    "url": "https://newon.app/fr/resources/education/#idea-to-mvp",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4543,7 +4543,7 @@
     "title": "PRODUCT THINKING",
     "desc": "Seeing products through problems and user flows—not feature lists.",
     "type": "education",
-    "url": "https://www.newon.app/fr/resources/education/#product-thinking",
+    "url": "https://newon.app/fr/resources/education/#product-thinking",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4554,7 +4554,7 @@
     "title": "BUILDING WITH AI",
     "desc": "Practical patterns for shipping real products with AI as a partner.",
     "type": "education",
-    "url": "https://www.newon.app/fr/resources/education/#building-with-ai",
+    "url": "https://newon.app/fr/resources/education/#building-with-ai",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4565,7 +4565,7 @@
     "title": "APP LAUNCH BASICS",
     "desc": "Launch fundamentals: store listing, metadata, and early feedback.",
     "type": "education",
-    "url": "https://www.newon.app/fr/resources/education/#app-launch-basics",
+    "url": "https://newon.app/fr/resources/education/#app-launch-basics",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4576,7 +4576,7 @@
     "title": "VALIDATING IDEAS",
     "desc": "Ways to test a hypothesis quickly before building big.",
     "type": "education",
-    "url": "https://www.newon.app/fr/resources/education/#validating-ideas",
+    "url": "https://newon.app/fr/resources/education/#validating-ideas",
     "lang": "fr",
     "featured": false,
     "tags": [
@@ -4587,7 +4587,7 @@
     "title": "BabyLog",
     "desc": "BabyLog",
     "type": "apps",
-    "url": "https://www.newon.app/de/#babylog-app",
+    "url": "https://newon.app/de/#babylog-app",
     "lang": "de",
     "featured": true,
     "tags": [
@@ -4599,7 +4599,7 @@
     "title": "SAVY",
     "desc": "SAVY",
     "type": "apps",
-    "url": "https://www.newon.app/de/#savy-app",
+    "url": "https://newon.app/de/#savy-app",
     "lang": "de",
     "featured": true,
     "tags": [
@@ -4611,7 +4611,7 @@
     "title": "My World",
     "desc": "My World",
     "type": "apps",
-    "url": "https://www.newon.app/de/#myworld-app",
+    "url": "https://newon.app/de/#myworld-app",
     "lang": "de",
     "featured": true,
     "tags": [
@@ -4623,7 +4623,7 @@
     "title": "Pillmate",
     "desc": "Pillmate",
     "type": "apps",
-    "url": "https://www.newon.app/de/#pillmate-app",
+    "url": "https://newon.app/de/#pillmate-app",
     "lang": "de",
     "featured": true,
     "tags": [
@@ -4635,7 +4635,7 @@
     "title": "OX MONTH",
     "desc": "OX MONTH",
     "type": "apps",
-    "url": "https://www.newon.app/de/#ox-month",
+    "url": "https://newon.app/de/#ox-month",
     "lang": "de",
     "featured": true,
     "tags": [
@@ -4647,7 +4647,7 @@
     "title": "Newon+",
     "desc": "Newon+",
     "type": "apps",
-    "url": "https://www.newon.app/de/#newon-plus-app",
+    "url": "https://newon.app/de/#newon-plus-app",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4659,7 +4659,7 @@
     "title": "PetLog",
     "desc": "PetLog",
     "type": "apps",
-    "url": "https://www.newon.app/de/#petlog-app",
+    "url": "https://newon.app/de/#petlog-app",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4671,7 +4671,7 @@
     "title": "GoalUp",
     "desc": "GoalUp",
     "type": "apps",
-    "url": "https://www.newon.app/de/#goalup-app",
+    "url": "https://newon.app/de/#goalup-app",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4683,7 +4683,7 @@
     "title": "CountUp",
     "desc": "CountUp",
     "type": "apps",
-    "url": "https://www.newon.app/de/#countup-app",
+    "url": "https://newon.app/de/#countup-app",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4695,7 +4695,7 @@
     "title": "SubPing",
     "desc": "SubPing",
     "type": "apps",
-    "url": "https://www.newon.app/de/#subping-app",
+    "url": "https://newon.app/de/#subping-app",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4707,7 +4707,7 @@
     "title": "PiggyUp",
     "desc": "PiggyUp",
     "type": "apps",
-    "url": "https://www.newon.app/de/#piggyup-app",
+    "url": "https://newon.app/de/#piggyup-app",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4719,7 +4719,7 @@
     "title": "EatOn",
     "desc": "EatOn",
     "type": "apps",
-    "url": "https://www.newon.app/de/#eaton-app",
+    "url": "https://newon.app/de/#eaton-app",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4731,7 +4731,7 @@
     "title": "FitOn",
     "desc": "FitOn",
     "type": "apps",
-    "url": "https://www.newon.app/de/#fiton-app",
+    "url": "https://newon.app/de/#fiton-app",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4743,7 +4743,7 @@
     "title": "404: HUMAN",
     "desc": "",
     "type": "games",
-    "url": "https://www.newon.app/de/404-human/",
+    "url": "https://newon.app/de/404-human/",
     "lang": "de",
     "featured": true,
     "tags": [
@@ -4754,7 +4754,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/de/ai/products/",
+    "url": "https://newon.app/de/ai/products/",
     "lang": "de",
     "featured": true,
     "tags": [
@@ -4765,7 +4765,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/de/ai/products/",
+    "url": "https://newon.app/de/ai/products/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4776,7 +4776,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/de/ai/products/",
+    "url": "https://newon.app/de/ai/products/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4787,7 +4787,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/de/ai/products/",
+    "url": "https://newon.app/de/ai/products/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4798,7 +4798,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/de/saas/products/",
+    "url": "https://newon.app/de/saas/products/",
     "lang": "de",
     "featured": true,
     "tags": [
@@ -4809,7 +4809,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/de/saas/products/",
+    "url": "https://newon.app/de/saas/products/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4820,7 +4820,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/de/saas/products/",
+    "url": "https://newon.app/de/saas/products/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4831,7 +4831,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/de/saas/products/",
+    "url": "https://newon.app/de/saas/products/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4843,7 +4843,7 @@
     "title": "QR Code Generator",
     "desc": "Turn text and URLs into QR codes",
     "type": "tools",
-    "url": "https://www.newon.app/de/tools/qr/",
+    "url": "https://newon.app/de/tools/qr/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4857,7 +4857,7 @@
     "title": "Random Picker",
     "desc": "Pick one item from a list at random",
     "type": "tools",
-    "url": "https://www.newon.app/de/tools/random-picker/",
+    "url": "https://newon.app/de/tools/random-picker/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4871,7 +4871,7 @@
     "title": "Wheel Spinner",
     "desc": "Spin a wheel to pick an item",
     "type": "tools",
-    "url": "https://www.newon.app/de/tools/wheel/",
+    "url": "https://newon.app/de/tools/wheel/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4885,7 +4885,7 @@
     "title": "D-Day Calculator",
     "desc": "Count days to a target date as D− / D+.",
     "type": "tools",
-    "url": "https://www.newon.app/de/tools/dday/",
+    "url": "https://newon.app/de/tools/dday/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4899,7 +4899,7 @@
     "title": "Character Counter",
     "desc": "Count characters, characters without spaces, words, and lines.",
     "type": "tools",
-    "url": "https://www.newon.app/de/tools/counter/",
+    "url": "https://newon.app/de/tools/counter/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4913,7 +4913,7 @@
     "title": "Password Generator",
     "desc": "Generate secure passwords to your rules",
     "type": "tools",
-    "url": "https://www.newon.app/de/tools/password/",
+    "url": "https://newon.app/de/tools/password/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4927,7 +4927,7 @@
     "title": "UUID Generator",
     "desc": "Generate UUID v4 instantly",
     "type": "tools",
-    "url": "https://www.newon.app/de/tools/uuid/",
+    "url": "https://newon.app/de/tools/uuid/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4941,7 +4941,7 @@
     "title": "JSON Formatter",
     "desc": "Format, minify, and validate JSON",
     "type": "tools",
-    "url": "https://www.newon.app/de/tools/json/",
+    "url": "https://newon.app/de/tools/json/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4955,7 +4955,7 @@
     "title": "Color Converter",
     "desc": "Convert HEX and RGB colors",
     "type": "tools",
-    "url": "https://www.newon.app/de/tools/color/",
+    "url": "https://newon.app/de/tools/color/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4969,7 +4969,7 @@
     "title": "Percentage Calculator",
     "desc": "Calculate percentages and change",
     "type": "tools",
-    "url": "https://www.newon.app/de/tools/percent/",
+    "url": "https://newon.app/de/tools/percent/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4983,7 +4983,7 @@
     "title": "Subscription Cost Calculator",
     "desc": "Sum subscription service costs",
     "type": "tools",
-    "url": "https://www.newon.app/de/tools/subscription/",
+    "url": "https://newon.app/de/tools/subscription/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -4997,7 +4997,7 @@
     "title": "Date Calculator",
     "desc": "Calculate the span between two dates",
     "type": "tools",
-    "url": "https://www.newon.app/de/tools/date/",
+    "url": "https://newon.app/de/tools/date/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5011,7 +5011,7 @@
     "title": "UTM Builder",
     "desc": "Build campaign URLs with UTM parameters.",
     "type": "tools",
-    "url": "https://www.newon.app/de/tools/utm/",
+    "url": "https://newon.app/de/tools/utm/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5025,7 +5025,7 @@
     "title": "App Launch Checklist",
     "desc": "Pre-launch app checklist (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/de/tools/app-launch-checklist/",
+    "url": "https://newon.app/de/tools/app-launch-checklist/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5039,7 +5039,7 @@
     "title": "MVP Planner",
     "desc": "Scope and prioritize an MVP (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/de/tools/mvp-planner/",
+    "url": "https://newon.app/de/tools/mvp-planner/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5053,7 +5053,7 @@
     "title": "App Pricing Calculator",
     "desc": "Model app and subscription pricing (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/de/tools/app-pricing-calculator/",
+    "url": "https://newon.app/de/tools/app-pricing-calculator/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5066,7 +5066,7 @@
   {
     "title": "products",
     "type": "page",
-    "url": "https://www.newon.app/de/products/",
+    "url": "https://newon.app/de/products/",
     "lang": "de",
     "featured": true,
     "tags": [
@@ -5076,7 +5076,7 @@
   {
     "title": "ai",
     "type": "page",
-    "url": "https://www.newon.app/de/ai/",
+    "url": "https://newon.app/de/ai/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5086,7 +5086,7 @@
   {
     "title": "saas",
     "type": "page",
-    "url": "https://www.newon.app/de/saas/",
+    "url": "https://newon.app/de/saas/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5096,7 +5096,7 @@
   {
     "title": "games",
     "type": "page",
-    "url": "https://www.newon.app/de/games/",
+    "url": "https://newon.app/de/games/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5106,7 +5106,7 @@
   {
     "title": "business",
     "type": "page",
-    "url": "https://www.newon.app/de/business/",
+    "url": "https://newon.app/de/business/",
     "lang": "de",
     "featured": true,
     "tags": [
@@ -5116,7 +5116,7 @@
   {
     "title": "tools",
     "type": "page",
-    "url": "https://www.newon.app/de/tools/",
+    "url": "https://newon.app/de/tools/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5126,7 +5126,7 @@
   {
     "title": "Ressourcen",
     "type": "page",
-    "url": "https://www.newon.app/de/resources/",
+    "url": "https://newon.app/de/resources/",
     "lang": "de",
     "featured": true,
     "tags": [
@@ -5136,7 +5136,7 @@
   {
     "title": "store",
     "type": "page",
-    "url": "https://www.newon.app/de/resources/store/",
+    "url": "https://newon.app/de/resources/store/",
     "lang": "de",
     "featured": true,
     "tags": [
@@ -5147,7 +5147,7 @@
   {
     "title": "insights",
     "type": "page",
-    "url": "https://www.newon.app/de/resources/insights/",
+    "url": "https://newon.app/de/resources/insights/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5158,7 +5158,7 @@
   {
     "title": "blog",
     "type": "page",
-    "url": "https://www.newon.app/de/resources/blog/",
+    "url": "https://newon.app/de/resources/blog/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5169,7 +5169,7 @@
   {
     "title": "newsletter",
     "type": "page",
-    "url": "https://www.newon.app/de/resources/newsletter/",
+    "url": "https://newon.app/de/resources/newsletter/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5180,7 +5180,7 @@
   {
     "title": "education",
     "type": "page",
-    "url": "https://www.newon.app/de/resources/education/",
+    "url": "https://newon.app/de/resources/education/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5192,7 +5192,7 @@
     "title": "NEWON Project Starter Kit",
     "desc": "A five-document business kit: requirements, quotation, scope, contract draft, and delivery checklist.",
     "type": "store",
-    "url": "https://www.newon.app/de/resources/store/newon-project-starter-kit/",
+    "url": "https://newon.app/de/resources/store/newon-project-starter-kit/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5205,7 +5205,7 @@
     "title": "App Launch Kit",
     "desc": "Pre-launch checklist, store metadata, and launch schedule templates.",
     "type": "store",
-    "url": "https://www.newon.app/de/resources/store/app-launch-kit/",
+    "url": "https://newon.app/de/resources/store/app-launch-kit/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5218,7 +5218,7 @@
     "title": "MVP Planning Kit",
     "desc": "Worksheets from problem definition through MVP scope.",
     "type": "store",
-    "url": "https://www.newon.app/de/resources/store/mvp-planning-kit/",
+    "url": "https://newon.app/de/resources/store/mvp-planning-kit/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5231,7 +5231,7 @@
     "title": "Website Launch Checklist",
     "desc": "Pre-launch checklist for SEO, performance, content, and legal notices.",
     "type": "store",
-    "url": "https://www.newon.app/de/resources/store/website-launch-checklist/",
+    "url": "https://newon.app/de/resources/store/website-launch-checklist/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5244,7 +5244,7 @@
     "title": "Business Planning Workbook",
     "desc": "A workbook to structure problem, market, model, and execution plans.",
     "type": "store",
-    "url": "https://www.newon.app/de/resources/store/business-planning-workbook/",
+    "url": "https://newon.app/de/resources/store/business-planning-workbook/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5257,7 +5257,7 @@
     "title": "Product Research Template",
     "desc": "A product research template for interviews, hypotheses, and competitor notes.",
     "type": "store",
-    "url": "https://www.newon.app/de/resources/store/product-research-template/",
+    "url": "https://newon.app/de/resources/store/product-research-template/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5270,7 +5270,7 @@
     "title": "Founder Dashboard",
     "desc": "A founder dashboard template for metrics, tasks, and experiments.",
     "type": "store",
-    "url": "https://www.newon.app/de/resources/store/founder-dashboard/",
+    "url": "https://newon.app/de/resources/store/founder-dashboard/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5283,7 +5283,7 @@
     "title": "Product Roadmap Template",
     "desc": "A roadmap template organized by quarter and theme.",
     "type": "store",
-    "url": "https://www.newon.app/de/resources/store/product-roadmap/",
+    "url": "https://newon.app/de/resources/store/product-roadmap/",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5296,7 +5296,7 @@
     "title": "FROM IDEA TO MVP",
     "desc": "How to narrow an idea into a testable minimum product.",
     "type": "education",
-    "url": "https://www.newon.app/de/resources/education/#idea-to-mvp",
+    "url": "https://newon.app/de/resources/education/#idea-to-mvp",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5307,7 +5307,7 @@
     "title": "PRODUCT THINKING",
     "desc": "Seeing products through problems and user flows—not feature lists.",
     "type": "education",
-    "url": "https://www.newon.app/de/resources/education/#product-thinking",
+    "url": "https://newon.app/de/resources/education/#product-thinking",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5318,7 +5318,7 @@
     "title": "BUILDING WITH AI",
     "desc": "Practical patterns for shipping real products with AI as a partner.",
     "type": "education",
-    "url": "https://www.newon.app/de/resources/education/#building-with-ai",
+    "url": "https://newon.app/de/resources/education/#building-with-ai",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5329,7 +5329,7 @@
     "title": "APP LAUNCH BASICS",
     "desc": "Launch fundamentals: store listing, metadata, and early feedback.",
     "type": "education",
-    "url": "https://www.newon.app/de/resources/education/#app-launch-basics",
+    "url": "https://newon.app/de/resources/education/#app-launch-basics",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5340,7 +5340,7 @@
     "title": "VALIDATING IDEAS",
     "desc": "Ways to test a hypothesis quickly before building big.",
     "type": "education",
-    "url": "https://www.newon.app/de/resources/education/#validating-ideas",
+    "url": "https://newon.app/de/resources/education/#validating-ideas",
     "lang": "de",
     "featured": false,
     "tags": [
@@ -5351,7 +5351,7 @@
     "title": "BabyLog",
     "desc": "BabyLog",
     "type": "apps",
-    "url": "https://www.newon.app/hi/#babylog-app",
+    "url": "https://newon.app/hi/#babylog-app",
     "lang": "hi",
     "featured": true,
     "tags": [
@@ -5363,7 +5363,7 @@
     "title": "SAVY",
     "desc": "SAVY",
     "type": "apps",
-    "url": "https://www.newon.app/hi/#savy-app",
+    "url": "https://newon.app/hi/#savy-app",
     "lang": "hi",
     "featured": true,
     "tags": [
@@ -5375,7 +5375,7 @@
     "title": "My World",
     "desc": "My World",
     "type": "apps",
-    "url": "https://www.newon.app/hi/#myworld-app",
+    "url": "https://newon.app/hi/#myworld-app",
     "lang": "hi",
     "featured": true,
     "tags": [
@@ -5387,7 +5387,7 @@
     "title": "Pillmate",
     "desc": "Pillmate",
     "type": "apps",
-    "url": "https://www.newon.app/hi/#pillmate-app",
+    "url": "https://newon.app/hi/#pillmate-app",
     "lang": "hi",
     "featured": true,
     "tags": [
@@ -5399,7 +5399,7 @@
     "title": "OX MONTH",
     "desc": "OX MONTH",
     "type": "apps",
-    "url": "https://www.newon.app/hi/#ox-month",
+    "url": "https://newon.app/hi/#ox-month",
     "lang": "hi",
     "featured": true,
     "tags": [
@@ -5411,7 +5411,7 @@
     "title": "Newon+",
     "desc": "Newon+",
     "type": "apps",
-    "url": "https://www.newon.app/hi/#newon-plus-app",
+    "url": "https://newon.app/hi/#newon-plus-app",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5423,7 +5423,7 @@
     "title": "PetLog",
     "desc": "PetLog",
     "type": "apps",
-    "url": "https://www.newon.app/hi/#petlog-app",
+    "url": "https://newon.app/hi/#petlog-app",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5435,7 +5435,7 @@
     "title": "GoalUp",
     "desc": "GoalUp",
     "type": "apps",
-    "url": "https://www.newon.app/hi/#goalup-app",
+    "url": "https://newon.app/hi/#goalup-app",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5447,7 +5447,7 @@
     "title": "CountUp",
     "desc": "CountUp",
     "type": "apps",
-    "url": "https://www.newon.app/hi/#countup-app",
+    "url": "https://newon.app/hi/#countup-app",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5459,7 +5459,7 @@
     "title": "SubPing",
     "desc": "SubPing",
     "type": "apps",
-    "url": "https://www.newon.app/hi/#subping-app",
+    "url": "https://newon.app/hi/#subping-app",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5471,7 +5471,7 @@
     "title": "PiggyUp",
     "desc": "PiggyUp",
     "type": "apps",
-    "url": "https://www.newon.app/hi/#piggyup-app",
+    "url": "https://newon.app/hi/#piggyup-app",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5483,7 +5483,7 @@
     "title": "EatOn",
     "desc": "EatOn",
     "type": "apps",
-    "url": "https://www.newon.app/hi/#eaton-app",
+    "url": "https://newon.app/hi/#eaton-app",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5495,7 +5495,7 @@
     "title": "FitOn",
     "desc": "FitOn",
     "type": "apps",
-    "url": "https://www.newon.app/hi/#fiton-app",
+    "url": "https://newon.app/hi/#fiton-app",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5507,7 +5507,7 @@
     "title": "404: HUMAN",
     "desc": "",
     "type": "games",
-    "url": "https://www.newon.app/hi/404-human/",
+    "url": "https://newon.app/hi/404-human/",
     "lang": "hi",
     "featured": true,
     "tags": [
@@ -5518,7 +5518,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/hi/ai/products/",
+    "url": "https://newon.app/hi/ai/products/",
     "lang": "hi",
     "featured": true,
     "tags": [
@@ -5529,7 +5529,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/hi/ai/products/",
+    "url": "https://newon.app/hi/ai/products/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5540,7 +5540,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/hi/ai/products/",
+    "url": "https://newon.app/hi/ai/products/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5551,7 +5551,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/hi/ai/products/",
+    "url": "https://newon.app/hi/ai/products/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5562,7 +5562,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/hi/saas/products/",
+    "url": "https://newon.app/hi/saas/products/",
     "lang": "hi",
     "featured": true,
     "tags": [
@@ -5573,7 +5573,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/hi/saas/products/",
+    "url": "https://newon.app/hi/saas/products/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5584,7 +5584,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/hi/saas/products/",
+    "url": "https://newon.app/hi/saas/products/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5595,7 +5595,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/hi/saas/products/",
+    "url": "https://newon.app/hi/saas/products/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5607,7 +5607,7 @@
     "title": "QR Code Generator",
     "desc": "Turn text and URLs into QR codes",
     "type": "tools",
-    "url": "https://www.newon.app/hi/tools/qr/",
+    "url": "https://newon.app/hi/tools/qr/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5621,7 +5621,7 @@
     "title": "Random Picker",
     "desc": "Pick one item from a list at random",
     "type": "tools",
-    "url": "https://www.newon.app/hi/tools/random-picker/",
+    "url": "https://newon.app/hi/tools/random-picker/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5635,7 +5635,7 @@
     "title": "Wheel Spinner",
     "desc": "Spin a wheel to pick an item",
     "type": "tools",
-    "url": "https://www.newon.app/hi/tools/wheel/",
+    "url": "https://newon.app/hi/tools/wheel/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5649,7 +5649,7 @@
     "title": "D-Day Calculator",
     "desc": "Count days to a target date as D− / D+.",
     "type": "tools",
-    "url": "https://www.newon.app/hi/tools/dday/",
+    "url": "https://newon.app/hi/tools/dday/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5663,7 +5663,7 @@
     "title": "Character Counter",
     "desc": "Count characters, characters without spaces, words, and lines.",
     "type": "tools",
-    "url": "https://www.newon.app/hi/tools/counter/",
+    "url": "https://newon.app/hi/tools/counter/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5677,7 +5677,7 @@
     "title": "Password Generator",
     "desc": "Generate secure passwords to your rules",
     "type": "tools",
-    "url": "https://www.newon.app/hi/tools/password/",
+    "url": "https://newon.app/hi/tools/password/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5691,7 +5691,7 @@
     "title": "UUID Generator",
     "desc": "Generate UUID v4 instantly",
     "type": "tools",
-    "url": "https://www.newon.app/hi/tools/uuid/",
+    "url": "https://newon.app/hi/tools/uuid/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5705,7 +5705,7 @@
     "title": "JSON Formatter",
     "desc": "Format, minify, and validate JSON",
     "type": "tools",
-    "url": "https://www.newon.app/hi/tools/json/",
+    "url": "https://newon.app/hi/tools/json/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5719,7 +5719,7 @@
     "title": "Color Converter",
     "desc": "Convert HEX and RGB colors",
     "type": "tools",
-    "url": "https://www.newon.app/hi/tools/color/",
+    "url": "https://newon.app/hi/tools/color/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5733,7 +5733,7 @@
     "title": "Percentage Calculator",
     "desc": "Calculate percentages and change",
     "type": "tools",
-    "url": "https://www.newon.app/hi/tools/percent/",
+    "url": "https://newon.app/hi/tools/percent/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5747,7 +5747,7 @@
     "title": "Subscription Cost Calculator",
     "desc": "Sum subscription service costs",
     "type": "tools",
-    "url": "https://www.newon.app/hi/tools/subscription/",
+    "url": "https://newon.app/hi/tools/subscription/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5761,7 +5761,7 @@
     "title": "Date Calculator",
     "desc": "Calculate the span between two dates",
     "type": "tools",
-    "url": "https://www.newon.app/hi/tools/date/",
+    "url": "https://newon.app/hi/tools/date/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5775,7 +5775,7 @@
     "title": "UTM Builder",
     "desc": "Build campaign URLs with UTM parameters.",
     "type": "tools",
-    "url": "https://www.newon.app/hi/tools/utm/",
+    "url": "https://newon.app/hi/tools/utm/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5789,7 +5789,7 @@
     "title": "App Launch Checklist",
     "desc": "Pre-launch app checklist (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/hi/tools/app-launch-checklist/",
+    "url": "https://newon.app/hi/tools/app-launch-checklist/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5803,7 +5803,7 @@
     "title": "MVP Planner",
     "desc": "Scope and prioritize an MVP (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/hi/tools/mvp-planner/",
+    "url": "https://newon.app/hi/tools/mvp-planner/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5817,7 +5817,7 @@
     "title": "App Pricing Calculator",
     "desc": "Model app and subscription pricing (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/hi/tools/app-pricing-calculator/",
+    "url": "https://newon.app/hi/tools/app-pricing-calculator/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5830,7 +5830,7 @@
   {
     "title": "products",
     "type": "page",
-    "url": "https://www.newon.app/hi/products/",
+    "url": "https://newon.app/hi/products/",
     "lang": "hi",
     "featured": true,
     "tags": [
@@ -5840,7 +5840,7 @@
   {
     "title": "ai",
     "type": "page",
-    "url": "https://www.newon.app/hi/ai/",
+    "url": "https://newon.app/hi/ai/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5850,7 +5850,7 @@
   {
     "title": "saas",
     "type": "page",
-    "url": "https://www.newon.app/hi/saas/",
+    "url": "https://newon.app/hi/saas/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5860,7 +5860,7 @@
   {
     "title": "games",
     "type": "page",
-    "url": "https://www.newon.app/hi/games/",
+    "url": "https://newon.app/hi/games/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5870,7 +5870,7 @@
   {
     "title": "business",
     "type": "page",
-    "url": "https://www.newon.app/hi/business/",
+    "url": "https://newon.app/hi/business/",
     "lang": "hi",
     "featured": true,
     "tags": [
@@ -5880,7 +5880,7 @@
   {
     "title": "tools",
     "type": "page",
-    "url": "https://www.newon.app/hi/tools/",
+    "url": "https://newon.app/hi/tools/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5890,7 +5890,7 @@
   {
     "title": "संसाधन",
     "type": "page",
-    "url": "https://www.newon.app/hi/resources/",
+    "url": "https://newon.app/hi/resources/",
     "lang": "hi",
     "featured": true,
     "tags": [
@@ -5900,7 +5900,7 @@
   {
     "title": "store",
     "type": "page",
-    "url": "https://www.newon.app/hi/resources/store/",
+    "url": "https://newon.app/hi/resources/store/",
     "lang": "hi",
     "featured": true,
     "tags": [
@@ -5911,7 +5911,7 @@
   {
     "title": "insights",
     "type": "page",
-    "url": "https://www.newon.app/hi/resources/insights/",
+    "url": "https://newon.app/hi/resources/insights/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5922,7 +5922,7 @@
   {
     "title": "blog",
     "type": "page",
-    "url": "https://www.newon.app/hi/resources/blog/",
+    "url": "https://newon.app/hi/resources/blog/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5933,7 +5933,7 @@
   {
     "title": "newsletter",
     "type": "page",
-    "url": "https://www.newon.app/hi/resources/newsletter/",
+    "url": "https://newon.app/hi/resources/newsletter/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5944,7 +5944,7 @@
   {
     "title": "education",
     "type": "page",
-    "url": "https://www.newon.app/hi/resources/education/",
+    "url": "https://newon.app/hi/resources/education/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5956,7 +5956,7 @@
     "title": "NEWON Project Starter Kit",
     "desc": "A five-document business kit: requirements, quotation, scope, contract draft, and delivery checklist.",
     "type": "store",
-    "url": "https://www.newon.app/hi/resources/store/newon-project-starter-kit/",
+    "url": "https://newon.app/hi/resources/store/newon-project-starter-kit/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5969,7 +5969,7 @@
     "title": "App Launch Kit",
     "desc": "Pre-launch checklist, store metadata, and launch schedule templates.",
     "type": "store",
-    "url": "https://www.newon.app/hi/resources/store/app-launch-kit/",
+    "url": "https://newon.app/hi/resources/store/app-launch-kit/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5982,7 +5982,7 @@
     "title": "MVP Planning Kit",
     "desc": "Worksheets from problem definition through MVP scope.",
     "type": "store",
-    "url": "https://www.newon.app/hi/resources/store/mvp-planning-kit/",
+    "url": "https://newon.app/hi/resources/store/mvp-planning-kit/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -5995,7 +5995,7 @@
     "title": "Website Launch Checklist",
     "desc": "Pre-launch checklist for SEO, performance, content, and legal notices.",
     "type": "store",
-    "url": "https://www.newon.app/hi/resources/store/website-launch-checklist/",
+    "url": "https://newon.app/hi/resources/store/website-launch-checklist/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -6008,7 +6008,7 @@
     "title": "Business Planning Workbook",
     "desc": "A workbook to structure problem, market, model, and execution plans.",
     "type": "store",
-    "url": "https://www.newon.app/hi/resources/store/business-planning-workbook/",
+    "url": "https://newon.app/hi/resources/store/business-planning-workbook/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -6021,7 +6021,7 @@
     "title": "Product Research Template",
     "desc": "A product research template for interviews, hypotheses, and competitor notes.",
     "type": "store",
-    "url": "https://www.newon.app/hi/resources/store/product-research-template/",
+    "url": "https://newon.app/hi/resources/store/product-research-template/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -6034,7 +6034,7 @@
     "title": "Founder Dashboard",
     "desc": "A founder dashboard template for metrics, tasks, and experiments.",
     "type": "store",
-    "url": "https://www.newon.app/hi/resources/store/founder-dashboard/",
+    "url": "https://newon.app/hi/resources/store/founder-dashboard/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -6047,7 +6047,7 @@
     "title": "Product Roadmap Template",
     "desc": "A roadmap template organized by quarter and theme.",
     "type": "store",
-    "url": "https://www.newon.app/hi/resources/store/product-roadmap/",
+    "url": "https://newon.app/hi/resources/store/product-roadmap/",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -6060,7 +6060,7 @@
     "title": "FROM IDEA TO MVP",
     "desc": "How to narrow an idea into a testable minimum product.",
     "type": "education",
-    "url": "https://www.newon.app/hi/resources/education/#idea-to-mvp",
+    "url": "https://newon.app/hi/resources/education/#idea-to-mvp",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -6071,7 +6071,7 @@
     "title": "PRODUCT THINKING",
     "desc": "Seeing products through problems and user flows—not feature lists.",
     "type": "education",
-    "url": "https://www.newon.app/hi/resources/education/#product-thinking",
+    "url": "https://newon.app/hi/resources/education/#product-thinking",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -6082,7 +6082,7 @@
     "title": "BUILDING WITH AI",
     "desc": "Practical patterns for shipping real products with AI as a partner.",
     "type": "education",
-    "url": "https://www.newon.app/hi/resources/education/#building-with-ai",
+    "url": "https://newon.app/hi/resources/education/#building-with-ai",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -6093,7 +6093,7 @@
     "title": "APP LAUNCH BASICS",
     "desc": "Launch fundamentals: store listing, metadata, and early feedback.",
     "type": "education",
-    "url": "https://www.newon.app/hi/resources/education/#app-launch-basics",
+    "url": "https://newon.app/hi/resources/education/#app-launch-basics",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -6104,7 +6104,7 @@
     "title": "VALIDATING IDEAS",
     "desc": "Ways to test a hypothesis quickly before building big.",
     "type": "education",
-    "url": "https://www.newon.app/hi/resources/education/#validating-ideas",
+    "url": "https://newon.app/hi/resources/education/#validating-ideas",
     "lang": "hi",
     "featured": false,
     "tags": [
@@ -6115,7 +6115,7 @@
     "title": "BabyLog",
     "desc": "BabyLog",
     "type": "apps",
-    "url": "https://www.newon.app/id/#babylog-app",
+    "url": "https://newon.app/id/#babylog-app",
     "lang": "id",
     "featured": true,
     "tags": [
@@ -6127,7 +6127,7 @@
     "title": "SAVY",
     "desc": "SAVY",
     "type": "apps",
-    "url": "https://www.newon.app/id/#savy-app",
+    "url": "https://newon.app/id/#savy-app",
     "lang": "id",
     "featured": true,
     "tags": [
@@ -6139,7 +6139,7 @@
     "title": "My World",
     "desc": "My World",
     "type": "apps",
-    "url": "https://www.newon.app/id/#myworld-app",
+    "url": "https://newon.app/id/#myworld-app",
     "lang": "id",
     "featured": true,
     "tags": [
@@ -6151,7 +6151,7 @@
     "title": "Pillmate",
     "desc": "Pillmate",
     "type": "apps",
-    "url": "https://www.newon.app/id/#pillmate-app",
+    "url": "https://newon.app/id/#pillmate-app",
     "lang": "id",
     "featured": true,
     "tags": [
@@ -6163,7 +6163,7 @@
     "title": "OX MONTH",
     "desc": "OX MONTH",
     "type": "apps",
-    "url": "https://www.newon.app/id/#ox-month",
+    "url": "https://newon.app/id/#ox-month",
     "lang": "id",
     "featured": true,
     "tags": [
@@ -6175,7 +6175,7 @@
     "title": "Newon+",
     "desc": "Newon+",
     "type": "apps",
-    "url": "https://www.newon.app/id/#newon-plus-app",
+    "url": "https://newon.app/id/#newon-plus-app",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6187,7 +6187,7 @@
     "title": "PetLog",
     "desc": "PetLog",
     "type": "apps",
-    "url": "https://www.newon.app/id/#petlog-app",
+    "url": "https://newon.app/id/#petlog-app",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6199,7 +6199,7 @@
     "title": "GoalUp",
     "desc": "GoalUp",
     "type": "apps",
-    "url": "https://www.newon.app/id/#goalup-app",
+    "url": "https://newon.app/id/#goalup-app",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6211,7 +6211,7 @@
     "title": "CountUp",
     "desc": "CountUp",
     "type": "apps",
-    "url": "https://www.newon.app/id/#countup-app",
+    "url": "https://newon.app/id/#countup-app",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6223,7 +6223,7 @@
     "title": "SubPing",
     "desc": "SubPing",
     "type": "apps",
-    "url": "https://www.newon.app/id/#subping-app",
+    "url": "https://newon.app/id/#subping-app",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6235,7 +6235,7 @@
     "title": "PiggyUp",
     "desc": "PiggyUp",
     "type": "apps",
-    "url": "https://www.newon.app/id/#piggyup-app",
+    "url": "https://newon.app/id/#piggyup-app",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6247,7 +6247,7 @@
     "title": "EatOn",
     "desc": "EatOn",
     "type": "apps",
-    "url": "https://www.newon.app/id/#eaton-app",
+    "url": "https://newon.app/id/#eaton-app",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6259,7 +6259,7 @@
     "title": "FitOn",
     "desc": "FitOn",
     "type": "apps",
-    "url": "https://www.newon.app/id/#fiton-app",
+    "url": "https://newon.app/id/#fiton-app",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6271,7 +6271,7 @@
     "title": "404: HUMAN",
     "desc": "",
     "type": "games",
-    "url": "https://www.newon.app/id/404-human/",
+    "url": "https://newon.app/id/404-human/",
     "lang": "id",
     "featured": true,
     "tags": [
@@ -6282,7 +6282,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/id/ai/products/",
+    "url": "https://newon.app/id/ai/products/",
     "lang": "id",
     "featured": true,
     "tags": [
@@ -6293,7 +6293,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/id/ai/products/",
+    "url": "https://newon.app/id/ai/products/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6304,7 +6304,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/id/ai/products/",
+    "url": "https://newon.app/id/ai/products/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6315,7 +6315,7 @@
   {
     "desc": "",
     "type": "ai",
-    "url": "https://www.newon.app/id/ai/products/",
+    "url": "https://newon.app/id/ai/products/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6326,7 +6326,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/id/saas/products/",
+    "url": "https://newon.app/id/saas/products/",
     "lang": "id",
     "featured": true,
     "tags": [
@@ -6337,7 +6337,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/id/saas/products/",
+    "url": "https://newon.app/id/saas/products/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6348,7 +6348,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/id/saas/products/",
+    "url": "https://newon.app/id/saas/products/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6359,7 +6359,7 @@
   {
     "desc": "",
     "type": "saas",
-    "url": "https://www.newon.app/id/saas/products/",
+    "url": "https://newon.app/id/saas/products/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6371,7 +6371,7 @@
     "title": "QR Code Generator",
     "desc": "Turn text and URLs into QR codes",
     "type": "tools",
-    "url": "https://www.newon.app/id/tools/qr/",
+    "url": "https://newon.app/id/tools/qr/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6385,7 +6385,7 @@
     "title": "Random Picker",
     "desc": "Pick one item from a list at random",
     "type": "tools",
-    "url": "https://www.newon.app/id/tools/random-picker/",
+    "url": "https://newon.app/id/tools/random-picker/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6399,7 +6399,7 @@
     "title": "Wheel Spinner",
     "desc": "Spin a wheel to pick an item",
     "type": "tools",
-    "url": "https://www.newon.app/id/tools/wheel/",
+    "url": "https://newon.app/id/tools/wheel/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6413,7 +6413,7 @@
     "title": "D-Day Calculator",
     "desc": "Count days to a target date as D− / D+.",
     "type": "tools",
-    "url": "https://www.newon.app/id/tools/dday/",
+    "url": "https://newon.app/id/tools/dday/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6427,7 +6427,7 @@
     "title": "Character Counter",
     "desc": "Count characters, characters without spaces, words, and lines.",
     "type": "tools",
-    "url": "https://www.newon.app/id/tools/counter/",
+    "url": "https://newon.app/id/tools/counter/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6441,7 +6441,7 @@
     "title": "Password Generator",
     "desc": "Generate secure passwords to your rules",
     "type": "tools",
-    "url": "https://www.newon.app/id/tools/password/",
+    "url": "https://newon.app/id/tools/password/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6455,7 +6455,7 @@
     "title": "UUID Generator",
     "desc": "Generate UUID v4 instantly",
     "type": "tools",
-    "url": "https://www.newon.app/id/tools/uuid/",
+    "url": "https://newon.app/id/tools/uuid/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6469,7 +6469,7 @@
     "title": "JSON Formatter",
     "desc": "Format, minify, and validate JSON",
     "type": "tools",
-    "url": "https://www.newon.app/id/tools/json/",
+    "url": "https://newon.app/id/tools/json/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6483,7 +6483,7 @@
     "title": "Color Converter",
     "desc": "Convert HEX and RGB colors",
     "type": "tools",
-    "url": "https://www.newon.app/id/tools/color/",
+    "url": "https://newon.app/id/tools/color/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6497,7 +6497,7 @@
     "title": "Percentage Calculator",
     "desc": "Calculate percentages and change",
     "type": "tools",
-    "url": "https://www.newon.app/id/tools/percent/",
+    "url": "https://newon.app/id/tools/percent/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6511,7 +6511,7 @@
     "title": "Subscription Cost Calculator",
     "desc": "Sum subscription service costs",
     "type": "tools",
-    "url": "https://www.newon.app/id/tools/subscription/",
+    "url": "https://newon.app/id/tools/subscription/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6525,7 +6525,7 @@
     "title": "Date Calculator",
     "desc": "Calculate the span between two dates",
     "type": "tools",
-    "url": "https://www.newon.app/id/tools/date/",
+    "url": "https://newon.app/id/tools/date/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6539,7 +6539,7 @@
     "title": "UTM Builder",
     "desc": "Build campaign URLs with UTM parameters.",
     "type": "tools",
-    "url": "https://www.newon.app/id/tools/utm/",
+    "url": "https://newon.app/id/tools/utm/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6553,7 +6553,7 @@
     "title": "App Launch Checklist",
     "desc": "Pre-launch app checklist (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/id/tools/app-launch-checklist/",
+    "url": "https://newon.app/id/tools/app-launch-checklist/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6567,7 +6567,7 @@
     "title": "MVP Planner",
     "desc": "Scope and prioritize an MVP (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/id/tools/mvp-planner/",
+    "url": "https://newon.app/id/tools/mvp-planner/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6581,7 +6581,7 @@
     "title": "App Pricing Calculator",
     "desc": "Model app and subscription pricing (Coming Soon)",
     "type": "tools",
-    "url": "https://www.newon.app/id/tools/app-pricing-calculator/",
+    "url": "https://newon.app/id/tools/app-pricing-calculator/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6594,7 +6594,7 @@
   {
     "title": "products",
     "type": "page",
-    "url": "https://www.newon.app/id/products/",
+    "url": "https://newon.app/id/products/",
     "lang": "id",
     "featured": true,
     "tags": [
@@ -6604,7 +6604,7 @@
   {
     "title": "ai",
     "type": "page",
-    "url": "https://www.newon.app/id/ai/",
+    "url": "https://newon.app/id/ai/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6614,7 +6614,7 @@
   {
     "title": "saas",
     "type": "page",
-    "url": "https://www.newon.app/id/saas/",
+    "url": "https://newon.app/id/saas/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6624,7 +6624,7 @@
   {
     "title": "games",
     "type": "page",
-    "url": "https://www.newon.app/id/games/",
+    "url": "https://newon.app/id/games/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6634,7 +6634,7 @@
   {
     "title": "business",
     "type": "page",
-    "url": "https://www.newon.app/id/business/",
+    "url": "https://newon.app/id/business/",
     "lang": "id",
     "featured": true,
     "tags": [
@@ -6644,7 +6644,7 @@
   {
     "title": "tools",
     "type": "page",
-    "url": "https://www.newon.app/id/tools/",
+    "url": "https://newon.app/id/tools/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6654,7 +6654,7 @@
   {
     "title": "Sumber daya",
     "type": "page",
-    "url": "https://www.newon.app/id/resources/",
+    "url": "https://newon.app/id/resources/",
     "lang": "id",
     "featured": true,
     "tags": [
@@ -6664,7 +6664,7 @@
   {
     "title": "store",
     "type": "page",
-    "url": "https://www.newon.app/id/resources/store/",
+    "url": "https://newon.app/id/resources/store/",
     "lang": "id",
     "featured": true,
     "tags": [
@@ -6675,7 +6675,7 @@
   {
     "title": "insights",
     "type": "page",
-    "url": "https://www.newon.app/id/resources/insights/",
+    "url": "https://newon.app/id/resources/insights/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6686,7 +6686,7 @@
   {
     "title": "blog",
     "type": "page",
-    "url": "https://www.newon.app/id/resources/blog/",
+    "url": "https://newon.app/id/resources/blog/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6697,7 +6697,7 @@
   {
     "title": "newsletter",
     "type": "page",
-    "url": "https://www.newon.app/id/resources/newsletter/",
+    "url": "https://newon.app/id/resources/newsletter/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6708,7 +6708,7 @@
   {
     "title": "education",
     "type": "page",
-    "url": "https://www.newon.app/id/resources/education/",
+    "url": "https://newon.app/id/resources/education/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6720,7 +6720,7 @@
     "title": "NEWON Project Starter Kit",
     "desc": "A five-document business kit: requirements, quotation, scope, contract draft, and delivery checklist.",
     "type": "store",
-    "url": "https://www.newon.app/id/resources/store/newon-project-starter-kit/",
+    "url": "https://newon.app/id/resources/store/newon-project-starter-kit/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6733,7 +6733,7 @@
     "title": "App Launch Kit",
     "desc": "Pre-launch checklist, store metadata, and launch schedule templates.",
     "type": "store",
-    "url": "https://www.newon.app/id/resources/store/app-launch-kit/",
+    "url": "https://newon.app/id/resources/store/app-launch-kit/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6746,7 +6746,7 @@
     "title": "MVP Planning Kit",
     "desc": "Worksheets from problem definition through MVP scope.",
     "type": "store",
-    "url": "https://www.newon.app/id/resources/store/mvp-planning-kit/",
+    "url": "https://newon.app/id/resources/store/mvp-planning-kit/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6759,7 +6759,7 @@
     "title": "Website Launch Checklist",
     "desc": "Pre-launch checklist for SEO, performance, content, and legal notices.",
     "type": "store",
-    "url": "https://www.newon.app/id/resources/store/website-launch-checklist/",
+    "url": "https://newon.app/id/resources/store/website-launch-checklist/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6772,7 +6772,7 @@
     "title": "Business Planning Workbook",
     "desc": "A workbook to structure problem, market, model, and execution plans.",
     "type": "store",
-    "url": "https://www.newon.app/id/resources/store/business-planning-workbook/",
+    "url": "https://newon.app/id/resources/store/business-planning-workbook/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6785,7 +6785,7 @@
     "title": "Product Research Template",
     "desc": "A product research template for interviews, hypotheses, and competitor notes.",
     "type": "store",
-    "url": "https://www.newon.app/id/resources/store/product-research-template/",
+    "url": "https://newon.app/id/resources/store/product-research-template/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6798,7 +6798,7 @@
     "title": "Founder Dashboard",
     "desc": "A founder dashboard template for metrics, tasks, and experiments.",
     "type": "store",
-    "url": "https://www.newon.app/id/resources/store/founder-dashboard/",
+    "url": "https://newon.app/id/resources/store/founder-dashboard/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6811,7 +6811,7 @@
     "title": "Product Roadmap Template",
     "desc": "A roadmap template organized by quarter and theme.",
     "type": "store",
-    "url": "https://www.newon.app/id/resources/store/product-roadmap/",
+    "url": "https://newon.app/id/resources/store/product-roadmap/",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6824,7 +6824,7 @@
     "title": "FROM IDEA TO MVP",
     "desc": "How to narrow an idea into a testable minimum product.",
     "type": "education",
-    "url": "https://www.newon.app/id/resources/education/#idea-to-mvp",
+    "url": "https://newon.app/id/resources/education/#idea-to-mvp",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6835,7 +6835,7 @@
     "title": "PRODUCT THINKING",
     "desc": "Seeing products through problems and user flows—not feature lists.",
     "type": "education",
-    "url": "https://www.newon.app/id/resources/education/#product-thinking",
+    "url": "https://newon.app/id/resources/education/#product-thinking",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6846,7 +6846,7 @@
     "title": "BUILDING WITH AI",
     "desc": "Practical patterns for shipping real products with AI as a partner.",
     "type": "education",
-    "url": "https://www.newon.app/id/resources/education/#building-with-ai",
+    "url": "https://newon.app/id/resources/education/#building-with-ai",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6857,7 +6857,7 @@
     "title": "APP LAUNCH BASICS",
     "desc": "Launch fundamentals: store listing, metadata, and early feedback.",
     "type": "education",
-    "url": "https://www.newon.app/id/resources/education/#app-launch-basics",
+    "url": "https://newon.app/id/resources/education/#app-launch-basics",
     "lang": "id",
     "featured": false,
     "tags": [
@@ -6868,7 +6868,7 @@
     "title": "VALIDATING IDEAS",
     "desc": "Ways to test a hypothesis quickly before building big.",
     "type": "education",
-    "url": "https://www.newon.app/id/resources/education/#validating-ideas",
+    "url": "https://newon.app/id/resources/education/#validating-ideas",
     "lang": "id",
     "featured": false,
     "tags": [

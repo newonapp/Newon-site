@@ -893,7 +893,7 @@
       btn.setAttribute("aria-pressed", on ? "true" : "false");
     });
     var explore = document.querySelector('a[data-i18n="hero.ctaExplore"]');
-    if (explore) explore.setAttribute("href", lang === "en" ? "https://www.newon.app/en/" : "https://www.newon.app/ko/");
+    if (explore) explore.setAttribute("href", lang === "en" ? "https://newon.app/en/" : "https://newon.app/ko/");
   }
 
   function renderAll(lang) {

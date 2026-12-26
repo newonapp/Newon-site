@@ -6,4 +6,4 @@ Disallow: /ir/
 Disallow: /admin/
 Disallow: /admin/growth/
 
-Sitemap: https://www.newon.app/sitemap.xml
+Sitemap: https://newon.app/sitemap.xml

@@ -27,7 +27,7 @@ window.NEWON_CARD = {
     title: "CEO & App Developer",
     phone: "010-3923-8904",
     email: "newon@newon.app",
-    website: "https://www.newon.app/ko/",
+    website: "https://newon.app/ko/",
   },
   linkOrder: ["home", "ir", "portfolio", "appStore", "googlePlay", "contact", "saveContact"],
   links: {
