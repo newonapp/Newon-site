@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Your personal information may have been exposed | NEWON</title><link rel="alternate" hreflang="ko" href="../ko/"><link rel="alternate" hreflang="en" href="../en/"><link rel="alternate" hreflang="ja" href="../ja/"><link rel="alternate" hreflang="es" href="../es/"><link rel="alternate" hreflang="pt" href="../pt/"><link rel="alternate" hreflang="fr" href="../fr/"><link rel="alternate" hreflang="de" href="../de/"><link rel="alternate" hreflang="th" href="../th/"><link rel="alternate" hreflang="vi" href="../vi/"><link rel="alternate" hreflang="id" href="../id/"><link rel="alternate" hreflang="hi" href="../hi/"><link rel="alternate" hreflang="tr" href="../tr/"><link rel="alternate" hreflang="pl" href="../pl/"><style>*{box-sizing:border-box}body{margin:0;font:17px/1.65 system-ui,-apple-system,"Noto Sans",sans-serif;color:#1b1f24;background:#fff;overflow-wrap:anywhere}
+:lang(ko),:lang(ja){word-break:keep-all}:lang(ja){word-break:normal}main,nav{max-width:44rem;margin:0 auto;padding:0 1.25rem}nav{padding-top:1.25rem;font-size:.9rem}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:.25rem .9rem;margin:0;padding:0}nav a{display:inline-block;padding:.3rem 0}a{color:#0b57d0}[aria-current]{color:inherit;font-weight:700;text-decoration:none}
+h1{font-size:1.7rem;line-height:1.3;margin:1.5rem 0 1rem}h2{font-size:1.3rem;line-height:1.35;margin:2.5rem 0 .75rem;padding-top:1.25rem;border-top:1px solid #d5dae0}h3{font-size:1.05rem;margin:1.5rem 0 .5rem}
+li{margin:.45rem 0}ul,ol{padding-left:1.4rem}dt{font-weight:700;margin-top:.9rem}dd{margin:.15rem 0 0}.meta{color:#57606a;font-size:.9rem}.draft{background:#8a1c1c;color:#fff;padding:.6rem 1.25rem;text-align:center;font-weight:700}
+main{padding-bottom:4rem}@media(prefers-color-scheme:dark){body{color:#e6e9ed;background:#14171a}a{color:#8ab4f8}h2{border-color:#3a4047}.meta{color:#a5adb6}}</style></head>
+<body><nav aria-label="Language"><ul><li><a href="../ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="../en/" lang="en" hreflang="en" aria-current=page>English</a></li><li><a href="../ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li><li><a href="../pt/" lang="pt" hreflang="pt">Português</a></li><li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="../th/" lang="th" hreflang="th">ไทย</a></li><li><a href="../vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="../id/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="../hi/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="../tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="../pl/" lang="pl" hreflang="pl">Polski</a></li></ul></nav>
+<main>
+<h1>Your personal information may have been exposed</h1>
+<p class="meta">Last updated: 2026-12-26</p>
+<p>We are emailing everyone we can reach by email. We are also posting this here for people whose email address we do not have. This notice will stay up for at least 30 days.</p>
+<p>We have not yet confirmed who was actually affected or how many people. Receiving our email does not mean that a leak of your information has been confirmed.</p>
+<p><strong>Apps involved:</strong> Pillmate, BabyLog, MY WORLD, SAVY, PiggyUp, SubPing, OX MONTH, PetLog, GoalUp, CountUp, NEWON</p>
+<p>We are looking into two separate problems.</p>
+<h2>Your email address and converted password may have been sent outside our company</h2>
+<p>Because of a problem with sign-in in NEWON apps, your email address and a converted form of your password may have been sent to another company's server, which we did not intend. We do not yet know whether anyone saw or took this information. We have not confirmed a leak, and we have not confirmed that there was none. We are very sorry.</p>
+<h3>What information?</h3>
+<ul>
+<li>Your email address</li>
+<li>A converted form of your password (a SHA-256 value). It is not the password itself, but a short or simple password could be worked out from it.</li>
+<li>The name you entered when you signed up</li>
+</ul>
+<h3>When and how did this happen?</h3>
+<p>The apps were built to send this information to our website address (www.newon.app) when you signed up, signed in or reset your password (and, in some apps, when you changed it). That address connects to a server run by another company, GitHub. When an app checked whether an account existed, your email address was part of the web address.</p>
+<ul>
+<li>If a sign-in failed, a converted form of the password you typed by mistake may also have been sent.</li>
+<li>Some apps were built to send this information automatically just by being opened while you were signed in. Some could also send the sign-in saved by another NEWON app on the same phone.</li>
+<li>Some apps could also send this information when you entered your password again to delete your account.</li>
+<li>The address has connected to GitHub's server since April 1, 2026. We have not been able to confirm the day the sending first began.</li>
+<li>Apps that are installed now may still be sending it.</li>
+<li>As far as we have confirmed, we now have no program at that address that receives or stores the information, so the requests are rejected. Even so, rejected requests do reach GitHub's server. We cannot check whether GitHub's access records kept any of it.</li>
+</ul>
+<h2>Backups of your app records may have been exposed</h2>
+<p>Our server that backed up app records and checked subscriptions (api.newon.app) was missing a step to check who was asking. If there was a time when the server accepted backups, someone who knew your email address could have read or changed your records. We do not yet know whether your records were actually stored or seen by anyone else. We have not confirmed a leak, and we have not confirmed that there was none. We are very sorry.</p>
+<h3>What information?</h3>
+<p>Along with your email address, the apps were built to send the records below to this server. Please check the apps you have used.</p>
+<dl>
+<dt>Pillmate</dt><dd>Medicine list, dose records, family invitations and links, and your password. The app was built to send this password exactly as you typed it, not converted.</dd>
+<dt>BabyLog</dt><dd>Your child's growth, health, hospital schedule and grades, pregnancy and movement records, supplements, parent notes, family information, trade messages, and a converted password</dd>
+<dt>MY WORLD</dt><dd>Your name, travel diary, trip and flight records (including location coordinates), booking codes, the contents of boarding pass barcodes, document details, and a password saved temporarily during sign-up. For the passport and visa number fields, the app was built to send only the first 3 and last 2 characters in most cases. However, numbers you typed in a title or note may be included in full, and we could not confirm whether full numbers saved earlier were included.</dd>
+<dt>SAVY</dt><dd>Your name, transactions, categories, budgets, settings, and subscription status. The app was built to send them each time you saved a record while signed in. They may include records made on the same phone with another account or without signing in. When the app was first opened, your records may also have been sent under our test account's name. People outside our company could have known that account's email address. If any records were stored, other people could have seen them, but we have not been able to confirm whether any were stored or seen. If you also used PiggyUp or SubPing with the same email address, the names, amounts, dates, categories, and notes of spending and subscriptions brought in automatically from those apps may also have been included.</dd>
+<dt>PiggyUp</dt><dd>Spending and savings records. Older versions may have included your password as you typed it. If you also used SAVY or SubPing with the same email address, the names, amounts, dates, categories, and notes of spending and subscriptions brought in automatically from those apps may also have been included.</dd>
+<dt>SubPing</dt><dd>Subscription payment and bill-splitting records</dd>
+<dt>OX MONTH</dt><dd>Habit records, the app's account list, and a converted password. Separately, we found one record stored on our server by the sync feature. We believe it came from our own testing, but have not confirmed whose it is.</dd>
+<dt>PetLog</dt><dd>Pet information, community activity status, subscription information, and a converted password</dd>
+<dt>GoalUp</dt><dd>Goals and progress records</dd>
+<dt>CountUp</dt><dd>Counter records</dd>
+<dt>NEWON</dt><dd>Your user number and purchase information, sent to check your subscription. We found no feature that backs up app records.</dd>
+</dl>
+<h3>When and how did this happen?</h3>
+<ul>
+<li>The apps were built to send requests to this server when your records changed or when you opened the app. Requests to check your subscription included your email address in the web address.</li>
+<li>We set up this server on September 7, 2026.</li>
+<li>We have no detailed access records from September 7 to November 22, so we could not confirm whether any records were stored or read. The time that concerns us most is from about 11:00 a.m. to 12:35 p.m. on September 7 (Korea time).</li>
+<li>In the records we have, from November 23 to December 6, every backup request was rejected. The contents of rejected requests still reached our server, and the email address and IP address of some requests remain in our access records.</li>
+<li>We have not been able to confirm who received requests sent by the apps after December 6.</li>
+</ul>
+<h2>What to do now</h2>
+<ol>
+<li>If you use the same password for any other service, change it there now. If you ever typed a password for another service into a NEWON app by mistake, change that password too.</li>
+<li>Inside NEWON apps, do not change or reset your password yet. A new password could also be converted and sent. Passwords for other services should be changed now, as in step 1.</li>
+<li>Until the fixed apps are ready, please avoid signing out or signing in again if you can. Some apps may send it just by being opened, so until then, please open NEWON apps only when you really need to. But keep using medicine reminders, dose records, and anything else you need for your health as usual. This cannot undo anything that may already have been sent, so step 1 matters most.</li>
+<li>Do not delete the app. You may not be able to recover records that are only on your phone. In MY WORLD, do not sign out or sign in with another account. Travel records, photos, and documents that are only on your phone could be erased. If you have already signed out, do not sign in again. Please wait for our notice about the new version. We will write to you again when the fixed apps are ready. Please update every NEWON app you have installed at that time, without signing out.</li>
+<li>Do not reply to emails, texts, or calls that ask for your password or money, even if the person knows what you wrote in the app. We never ask for your password.</li>
+</ol>
+<h2>What we are doing</h2>
+<ul>
+<li>We are keeping the backup server (api.newon.app) off and preparing to cut the connection to this address.</li>
+<li>We are preparing apps that no longer send sign-in information or backups this way. They have not been released yet.</li>
+<li>We are keeping the related records and continuing to investigate.</li>
+<li>If we confirm a leak or learn anything new, we will tell you right away.</li>
+</ul>
+<h2>Contact and your rights</h2>
+<ul>
+<li>Privacy officer: Kyung Nawon, <a href="mailto:newon@newon.app">newon@newon.app</a>. Please do not include your password.</li>
+<li>If you have been harmed, please tell us. Under Korea's Personal Information Protection Act you can claim damages (Article 39) or statutory damages (Article 39-2).</li>
+<li>You can apply to Korea's Personal Information Dispute Mediation Committee (+82-1833-6972).</li>
+<li>In Korea, you can call 118 (Korea Internet &amp; Security Agency) to report a privacy violation or get advice. If you live elsewhere, you may be able to complain to your local data protection authority.</li>
+<li>You can ask us to show, correct, or delete the information we hold about you.</li>
+<li>In some apps, your sign-in information may have remained on our server after you deleted your account. If you want us to delete it, please email <a href="mailto:newon@newon.app">newon@newon.app</a>.</li>
+</ul>
+<p>Newon</p>
+</main></body></html>
